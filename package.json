@@ -1,0 +1,47 @@
+{
+	"name": "sobek",
+	"version": "1.0.0",
+	"private": true,
+	"license": "SEE LICENSE IN LICENSE",
+	"type": "module",
+	"engines": {
+		"node": ">=22.5"
+	},
+	"scripts": {
+		"dev": "next dev -H 127.0.0.1 -p 3000",
+		"build": "next build",
+		"start": "next start -H 127.0.0.1 -p 3000",
+		"intel": "node intel/worker.mjs",
+		"typecheck": "tsc --noEmit",
+		"lint": "eslint",
+		"seed:demo": "node scripts/seed-demo.mjs"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "^1.10.0",
+		"@fortawesome/free-brands-svg-icons": "^7.3.1",
+		"@modelcontextprotocol/sdk": "^1.32.2",
+		"material-symbols": "^0.48.3",
+		"next": "15.5.29",
+		"node-html-parser": "^7.1.0",
+		"openai": "^7.60.0",
+		"playwright-core": "^1.64.1",
+		"react": "19.2.3",
+		"react-dom": "19.2.3",
+		"react-markdown": "^10.1.0",
+		"remark-gfm": "^4.0.1",
+		"server-only": "^0.0.1",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@eslint/eslintrc": "^3",
+		"@types/node": "^22",
+		"@types/react": "^19",
+		"@types/react-dom": "^19",
+		"eslint": "^9",
+		"eslint-config-next": "15.5.29",
+		"typescript": "^5"
+	},
+	"overrides": {
+		"sharp": "^0.35.5"
+	}
+}

@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: every .env file except the example
+.env*
+!.env.example
+*.pem
+
+# Your data: database, uploads, the worker's browser profile
+data/
+intel/niches.json
+
+# Logs and editor or OS clutter
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Design previews stay local
+design-preview/

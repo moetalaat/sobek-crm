@@ -1,0 +1,10 @@
+{
+	"Plumbers": {
+		"queries": [
+			["plumber", "Manchester, UK", "GB"],
+			["plumber", "Austin, USA", "US"],
+			["plumber", "Toronto, Canada", "CA"]
+		],
+		"chain": "pimlico|dyno|british gas|roto-rooter|mr\\. rooter|benjamin franklin|home depot|city of "
+	}
+}

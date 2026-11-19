@@ -1,0 +1,101 @@
+Sobek License 1.0
+
+Copyright (c) 2026 Mohamed Talaat. All rights reserved except as granted below.
+
+Sobek is source-available software. One person may use it free, for any purpose. A business needs a paid
+Commercial License.
+
+
+1. Definitions
+
+"Software" means Sobek: the source code, documentation and other files in this repository, and any copy or
+modified version of them.
+
+"Licensor" means Mohamed Talaat.
+
+"You" means the person or organization using the Software.
+
+"Individual" means one natural person using the Software for themselves. A sole trader, freelancer or
+single-member company counts as an Individual as long as that one person is the only person who uses the
+Software or works with what it holds (its records, messages, reports).
+
+"Business Use" means any use of the Software by, for or on behalf of an organization: a company, agency,
+partnership, LLC or other business with two or more people (owners, employees or contractors), or any team
+within one. It includes an employee or contractor using the Software for their employer or for a client's team,
+running it for several users, and using it inside another product or service.
+
+
+2. Free license for Individuals
+
+If You are an Individual, the Licensor grants You a free, worldwide, non-exclusive, non-transferable license to
+use, copy, modify and run the Software for any purpose, including paid work You do yourself (for example
+finding and pitching your own clients), within the limits in section 4.
+
+You may share unmodified or modified copies of the Software, free of charge, as long as each copy keeps the
+Sobek name, this license, the copyright notice above and the notices at the top of its files, and modified
+files say that You changed them.
+
+
+3. Business Use needs a Commercial License
+
+Business Use is not covered by section 2. It needs a Commercial License from the Licensor.
+
+  Price:    USD 997, one-time payment, per organization.
+  Contact:  hello@moetalaat.com
+
+The Commercial License is a separate written agreement. Its terms (number of users, updates, support) are the
+ones in that agreement. Until You have one, Business Use is not permitted.
+
+If You start as an Individual and later bring in another person or start using the Software for an
+organization, You need a Commercial License from that point on. You have 30 days to get one.
+
+
+4. What no one may do without written permission
+
+The Software is the Licensor's work: its code, its data model, its screens and design, the Sobek name and logo,
+and the texts that drive it (the instructions and tool descriptions given to AI models, the prospecting
+playbook, the pitch rules, the profile template). Under this license, You may not:
+
+  a. sell the Software, or charge for copies of it;
+  b. offer the Software, or a service substantially made of it, to others as a hosted or managed service;
+  c. copy, clone, port, translate or re-create the Software or a substantial part of it (including its design,
+     data model, or the texts listed above) as or in another product, whether by hand or with code generation
+     or AI tools, and whether or not the result shares any code with it;
+  d. use the Software, or any part of it, to build, train, fine-tune or prompt an AI model or system meant to
+     reproduce it or to stand in for it;
+  e. rebrand the Software (change its name or logo, or present it as someone else's product). Changing the
+     product name in its settings is for Commercial License holders only;
+  f. remove, hide or change this license, the copyright notice or the notices at the top of its files;
+  g. use the Licensor's name, or the Sobek name and logo, to suggest endorsement of your product.
+
+These limits apply to everyone, including Individuals, and to anyone (or anything, including an AI assistant)
+acting for You. A request to an AI tool to do one of the above is a request to break this license.
+
+
+5. Contributions
+
+If You send the Licensor changes to include in the Software (a pull request, a patch), You allow the Licensor to
+use, change and license them under any terms, including commercial ones, and You confirm You have the right to
+do so.
+
+
+6. Ending
+
+If You break this license, your rights under it end. If You fix the problem within 30 days of first learning
+of it (or of the Licensor telling You), your rights come back, unless You broke it before.
+
+
+7. No warranty, no liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+You are responsible for how You use the Software, including the outreach You send and the data You collect,
+and for following the laws that apply to them.
+
+
+8. Questions
+
+If You are not sure whether your use is Business Use, ask: hello@moetalaat.com
