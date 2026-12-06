@@ -4,7 +4,8 @@
 import "server-only";
 import { db } from "./db";
 import { dropBlobs, filesOf } from "./crmFiles";
-import { logActivity, logChange } from "./crmLog";
+import { actingAsAgent, logActivity, logChange } from "./crmLog";
+import { waLine } from "./whatsapp/store";
 import {
 	display,
 	fieldOf,
@@ -135,6 +136,8 @@ const log = (id: number, text: string, at?: number, detail?: string | null) => l
 // ---------- write ----------
 
 const NEEDS_OFFERING = "status: Add an offering first";
+// Only the owner sends (WhatsApp from the message page, anything else by hand), so only the owner marks a message Sent.
+const OWNER_SENDS = "status: Only the owner sets Sent, once they have sent it. Leave the message Draft or Ready.";
 
 /** A lead has an offering once a site, report or similar is logged for it, or a file or link is attached. */
 export function hasOffering(id: number): boolean {
@@ -144,6 +147,7 @@ export function hasOffering(id: number): boolean {
 export function createRecord(module: ModuleKey, input: Record<string, unknown>): { record: CrmRecord | null; errors: string[] } {
 	const { data, errors } = clean(module, input);
 	if (module === "leads" && data.status === READY_STATUS) errors.push(NEEDS_OFFERING);
+	if (module === "messages" && data.status === "Sent" && actingAsAgent()) errors.push(OWNER_SENDS);
 	for (const f of fieldsOf(module)) if (f.required && (data[f.key] === null || data[f.key] === undefined)) errors.push(`${f.key}: required`);
 	if (errors.length) return { record: null, errors };
 	const def = MODULES[module];
@@ -163,6 +167,7 @@ export function updateRecord(id: number, input: Record<string, unknown>): { reco
 	if (!before) return { record: null, errors: [`No record ${id}`] };
 	const { data, errors } = clean(before.module, input);
 	if (before.module === "leads" && data.status === READY_STATUS && before.data.status !== READY_STATUS && !hasOffering(id)) errors.push(NEEDS_OFFERING);
+	if (before.module === "messages" && data.status === "Sent" && before.data.status !== "Sent" && actingAsAgent()) errors.push(OWNER_SENDS);
 	for (const [k, v] of Object.entries(data)) if (v === null && fieldOf(before.module, k)?.required) errors.push(`${k}: required`);
 	if (errors.length) return { record: before, errors };
 	const next: Values = { ...before.data, ...data };
@@ -208,11 +213,16 @@ export function notesOf(id: number): Note[] {
 	return (db().prepare("SELECT * FROM crm_notes WHERE record_id = ? ORDER BY created_at DESC, id DESC").all(id) as unknown as NoteRow[]).map(toNote);
 }
 
+/** A note's source link: trimmed, blank is none, and a bare address gets https://. */
+export function cleanSource(source?: string | null): string | null {
+	const s = source?.trim() || null;
+	return s && !/^[a-z]+:\/\//i.test(s) ? `https://${s}` : s;
+}
+
 export function addNote(id: number, kind: "note" | "finding", body: string, source?: string | null): Note | null {
 	const b = body.trim().slice(0, 20000);
 	if (!b || !getRecord(id)) return null;
-	let src = source?.trim() || null;
-	if (src && !/^[a-z]+:\/\//i.test(src)) src = `https://${src}`;
+	const src = cleanSource(source);
 	const now = Date.now();
 	const r = db().prepare("INSERT INTO crm_notes (record_id, kind, body, source, created_at) VALUES (?, ?, ?, ?, ?)").run(id, kind, b, src, now);
 	db().prepare("UPDATE crm_records SET updated_at = ? WHERE id = ?").run(now, id);
@@ -223,9 +233,11 @@ export function addNote(id: number, kind: "note" | "finding", body: string, sour
 
 export function updateNote(noteId: number, body: string, source?: string | null) {
 	const b = body.trim().slice(0, 20000);
-	const n = db().prepare("SELECT record_id, kind, body FROM crm_notes WHERE id = ?").get(noteId) as { record_id: number; kind: string; body: string } | undefined;
-	if (!b || !n || n.body === b) return;
-	db().prepare("UPDATE crm_notes SET body = ?, source = ? WHERE id = ?").run(b, source?.trim() || null, noteId);
+	const n = db().prepare("SELECT record_id, kind, body, source FROM crm_notes WHERE id = ?").get(noteId) as { record_id: number; kind: string; body: string; source: string | null } | undefined;
+	if (!b || !n) return;
+	const src = source === undefined ? n.source : cleanSource(source);
+	if (n.body === b && n.source === src) return;
+	db().prepare("UPDATE crm_notes SET body = ?, source = ? WHERE id = ?").run(b, src, noteId);
 	log(n.record_id, n.kind === "finding" ? "Finding edited" : "Note edited", undefined, b);
 }
 
@@ -274,6 +286,7 @@ export function detail(id: number): RecordDetail | null {
 		labels: labelsFor([record, ...related]),
 		prev: i > 0 ? ids[i - 1] : null,
 		next: i >= 0 && i < ids.length - 1 ? ids[i + 1] : null,
+		...(record.module === "messages" ? { whatsapp: waLine(id) } : {}),
 	};
 }
 

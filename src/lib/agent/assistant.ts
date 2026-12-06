@@ -12,6 +12,7 @@ import { assistantSettings, keyed, modelFor } from "../settings";
 import { toItems, toItemsOpenAI, type Item } from "./display";
 import { provider, type ProviderId } from "./providers";
 import { agentTools, INSTRUCTIONS, type AgentTool } from "./tools";
+import { proxiedFetch } from "@/lib/net";
 
 // The built-in assistant: the same instructions and tools as the MCP endpoint, on whichever provider has a key in
 // .env. A chat keeps the provider it started on. Messages are stored append-only in that provider's own format
@@ -124,7 +125,7 @@ const WEB_FETCH: AgentTool = {
 		const host = u.hostname.replace(/^\[|\]$/g, "");
 		if (!/^https?:$/.test(u.protocol) || /^(localhost|.*\.local|.*\.internal)$/i.test(host) || /^(127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|0\.|::1$|f[cd]|fe80)/i.test(host))
 			return { content: [{ type: "text" as const, text: "Only public http(s) pages can be fetched." }], isError: true };
-		const r = await fetch(u, { headers: { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
+		const r = await proxiedFetch(u, { headers: { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
 		const html = await r.text();
 		const text = html
 			.replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, " ")

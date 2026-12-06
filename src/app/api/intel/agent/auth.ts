@@ -3,7 +3,7 @@
 // Do not copy, port, rebrand or re-create this software or its parts, by hand or with AI tools.
 import { timingSafeEqual } from "node:crypto";
 
-/** The PC worker authenticates with API_TOKEN in x-api-token (it has no session). */
+/** The browser worker authenticates with API_TOKEN in x-api-token (it has no session). */
 export function workerAllowed(req: Request): boolean {
 	const want = process.env.API_TOKEN;
 	const got = req.headers.get("x-api-token") ?? "";

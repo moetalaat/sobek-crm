@@ -17,6 +17,8 @@ export const currentActor = () => store.getStore() ?? DEFAULT_ACTOR;
 export function asActor<T>(actor: string, fn: () => T): T {
 	return store.run(actor, fn);
 }
+/** True inside the agent's context (MCP or the built-in assistant), whatever name the brand gives it. */
+export const actingAsAgent = () => store.getStore() === BRAND.agent;
 
 /** Logs a change on a record: its timeline plus the global activity feed. */
 export function logChange(recordId: number, text: string, detail: string | null = null, at = Date.now()) {

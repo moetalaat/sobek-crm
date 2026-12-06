@@ -9,11 +9,13 @@
 // is set, the engine uses real Lighthouse scores instead (this stays as the
 // always-available baseline).
 import type { HTMLElement } from "node-html-parser";
+import { proxiedFetch } from "@/lib/net";
 
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 const MAX_ASSETS = 30;
-const CONCURRENCY = 10;
+// Through the scraping proxy (50 connections per port, shared with the browser worker): keep it to a few at once.
+const CONCURRENCY = 4;
 const ASSET_TIMEOUT_MS = 5000;
 
 export interface PerformanceResult {
@@ -39,7 +41,7 @@ function absUrl(base: string, href: string): string | null {
 
 async function assetSize(url: string): Promise<number> {
   try {
-    const res = await fetch(url, {
+    const res = await proxiedFetch(url, {
       redirect: "follow",
       signal: AbortSignal.timeout(ASSET_TIMEOUT_MS),
       headers: { "user-agent": UA },

@@ -2,16 +2,59 @@
 // Sobek License (see LICENSE): free for one individual; business use needs a paid license (hello@moetalaat.com).
 // Do not copy, port, rebrand or re-create this software or its parts, by hand or with AI tools.
 // Google Maps and Google search through a real Chrome window (persistent profile, so a captcha or consent answered
-// once stays answered). Headed browser, human pacing, pause on a captcha
-// so you can solve it in the window.
+// once stays answered). Headed browser, human pacing. Every request Chrome makes, and the one the worker makes from
+// Node (a LinkedIn redirect lookup), goes through the scraping proxy in SCRAPER_PROXY; without it nothing starts.
+// On a PC a captcha pauses so you can solve it in the window. On the server (WORKER_MODE=server) nobody is at the
+// window: Chrome runs on a virtual display and a block fails the attempt, so the worker can wait for the next IP.
+import fs from "node:fs";
 import path from "node:path";
+import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
-import { CHROME } from "./env.mjs";
+import { CHROME, env } from "./env.mjs";
 
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright-core");
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Unattended on the server: no one solves captchas or watches the window. */
+export const UNATTENDED = env.WORKER_MODE === "server";
+/** The Chrome profile (cookies, consent). A test run next to the server worker uses its own. */
+export const PROFILE = path.resolve(env.INTEL_PROFILE || "data/intel-browser");
+// Pages load more slowly through a residential proxy.
+const WAIT = UNATTENDED ? 30000 : 15000;
+
+/** The scraping proxy every browser request goes through. Throws when it isn't set: the worker never goes direct. */
+export function proxyServer() {
+	let u = null;
+	try {
+		u = new URL(String(env.SCRAPER_PROXY || "").trim());
+	} catch {}
+	if (!u || !/^(http|https|socks5):$/.test(u.protocol) || !u.hostname || !u.port) throw new Error("fatal: SCRAPER_PROXY is not set (http://host:port): the browser worker only runs through the scraping proxy");
+	return `${u.protocol}//${u.hostname}:${u.port}`;
+}
+
+// A virtual display for the headed Chrome on the server. Xvfb writes its display number to fd 3 once it is ready.
+async function ensureDisplay() {
+	if (!UNATTENDED || process.env.DISPLAY) return;
+	const x = spawn("Xvfb", ["-displayfd", "3", "-screen", "0", "1920x1080x24", "-nolisten", "tcp"], { stdio: ["ignore", "ignore", "ignore", "pipe"] });
+	const display = await new Promise((resolve, reject) => {
+		let out = "";
+		x.stdio[3].on("data", (d) => {
+			out += d;
+			if (out.includes("\n")) resolve(out.trim());
+		});
+		x.on("error", (e) => reject(new Error(`fatal: Xvfb did not start: ${e.message}`)));
+		x.on("exit", (code) => reject(new Error(`fatal: Xvfb exited (${code})`)));
+		setTimeout(() => reject(new Error("fatal: Xvfb did not start within 15 seconds")), 15000).unref();
+	});
+	process.env.DISPLAY = `:${display}`;
+	// If Xvfb ever dies, the next launch starts a new one.
+	x.on("exit", () => {
+		if (process.env.DISPLAY === `:${display}`) delete process.env.DISPLAY;
+	});
+	process.on("exit", () => x.kill());
+}
 
 const TWO_PART = new Set(["co.uk", "org.uk", "ac.uk", "gov.uk", "me.uk", "ltd.uk", "plc.uk", "net.uk", "gov.au", "edu.au", "org.au", "com.au", "net.au", "co.nz", "com.mx", "co.jp", "com.br", "co.za", "co.in", "com.sa", "com.eg", "com.tr"]);
 export function domainOf(u) {
@@ -31,21 +74,34 @@ const GL = { uk: "gb", "united kingdom": "gb", england: "gb", scotland: "gb", wa
 export const glOf = (location) => GL[location.split(",").pop().trim().toLowerCase()] ?? "us";
 
 let ctx = null;
+let openedAt = 0;
 export async function browser() {
 	if (ctx) return ctx;
-	ctx = await chromium.launchPersistentContext(path.resolve("data/intel-browser"), {
+	const server = proxyServer();
+	if (UNATTENDED) {
+		await ensureDisplay();
+		// A container that was stopped while Chrome ran leaves its profile locked.
+		for (const f of ["SingletonLock", "SingletonSocket", "SingletonCookie"]) fs.rmSync(path.join(PROFILE, f), { force: true });
+	}
+	ctx = await chromium.launchPersistentContext(PROFILE, {
 		executablePath: CHROME,
 		headless: false,
 		viewport: { width: 1280, height: 900 },
 		locale: "en-US",
-		args: ["--lang=en-US", "--disable-blink-features=AutomationControlled"],
+		// Playwright's own proxy option, not a --proxy-server flag: it also covers requests made through the context.
+		proxy: { server },
+		// No QUIC and no WebRTC over UDP: both would leave outside the proxy.
+		args: ["--lang=en-US", "--disable-blink-features=AutomationControlled", "--disable-quic", "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"],
 	});
+	openedAt = Date.now();
 	// If the window gets closed, the next job opens a new one instead of failing.
 	ctx.on("close", () => {
 		ctx = null;
 	});
 	return ctx;
 }
+/** When the open browser started (0 when none is open). */
+export const browserOpenedAt = () => (ctx ? openedAt : 0);
 export async function closeBrowser() {
 	await ctx?.close().catch(() => {});
 	ctx = null;
@@ -65,7 +121,8 @@ async function consent(p) {
 
 async function blocked(p) {
 	if (/\/sorry\//.test(p.url())) return true;
-	return p.evaluate(() => !!document.querySelector('#captcha-form, form[action*="sorry"], iframe[src*="recaptcha"]') || /unusual traffic from your computer network/i.test(document.body?.innerText || "")).catch(() => false);
+	// "Verifying your request" is Google's interstitial check: a block for the server, wait it out on a PC.
+	return p.evaluate(() => !!document.querySelector('#captcha-form, form[action*="sorry"], iframe[src*="recaptcha"]') || /unusual traffic from your computer network|verifying your request/i.test(document.body?.innerText || "")).catch(() => false);
 }
 async function waitOutCaptcha(p) {
 	console.log("\n  >>> Google is showing a captcha. Solve it in the Chrome window; waiting up to 3 minutes.\n");
@@ -80,6 +137,29 @@ async function waitOutCaptcha(p) {
 	throw new Error("captcha not solved within 3 minutes");
 }
 
+/** A captcha or "unusual traffic" page: on a PC wait for a person; on the server fail, so the next IP can try. */
+async function handleBlock(p) {
+	if (!(await blocked(p))) return false;
+	if (UNATTENDED) throw new Error("blocked: Google is challenging this proxy IP (captcha or verification page)");
+	await waitOutCaptcha(p);
+	return true;
+}
+
+/** Opens a URL. On the server a 403 or 429 from Google is a block, not a page to read. */
+async function open(p, url, timeout) {
+	const res = await p.goto(url, { waitUntil: "domcontentloaded", timeout });
+	const status = res?.status() ?? 0;
+	if (UNATTENDED && (status === 403 || status === 429)) throw new Error(`blocked: Google answered ${status} for this proxy IP`);
+	return res;
+}
+
+/** A place's panel really loaded: it shows the place's details or the page moved to the place's own address. */
+const isPlace = (d) => !!d && !!(d.address || d.category || d.rating || d.phone || d.website || /\/maps\/place\//.test(d.mapsUrl || ""));
+
+// Google's own "nothing found" pages: a real empty result, as opposed to a page that didn't load as expected.
+const noMapsResults = (p) => p.evaluate(() => /can.t find|cannot find|no results found/i.test(document.body?.innerText || "")).catch(() => false);
+const noSearchResults = (p) => p.evaluate(() => /did not match any documents|no results found for/i.test(document.body?.innerText || "")).catch(() => false);
+
 // ---------- Maps ----------
 
 /** Google Maps search: the businesses listed for a query in a place, in order, with rating, reviews, site, phone. */
@@ -87,15 +167,19 @@ export async function maps({ query, location, limit = 20, at = null }) {
 	const p = await page();
 	// at = { lat, lng }: search around the business itself, so rivals are its real neighbours.
 	const url = at ? `https://www.google.com/maps/search/${encodeURIComponent(query)}/@${at.lat},${at.lng},14z?hl=en` : `https://www.google.com/maps/search/${encodeURIComponent(`${query} in ${location}`)}?hl=en`;
-	await p.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+	await open(p, url, 60000);
 	await consent(p);
-	if (await blocked(p)) await waitOutCaptcha(p);
+	await handleBlock(p);
 	const feed = p.locator('div[role="feed"]');
-	const single = await feed.waitFor({ timeout: 15000 }).then(() => false).catch(() => true);
+	const single = await feed.waitFor({ timeout: WAIT }).then(() => false).catch(() => true);
 	if (single) {
-		// One exact match opens the place itself.
+		// One exact match opens the place itself. On the server a heading alone is not enough: a page whose results
+		// never arrived (the proxy's exit died after the page loaded) still has headings.
 		const one = await p.evaluate(placeFromPanel, null).catch(() => null);
-		return { query, location, places: one ? [{ rank: 1, ...one }] : [] };
+		if (one && (!UNATTENDED || isPlace(one))) return { query, location, places: [{ rank: 1, ...one }] };
+		// Neither a list nor a place: an empty result only when Google says it found nothing.
+		if (UNATTENDED && !(await noMapsResults(p))) throw new Error("shape: Google Maps showed neither a list nor a place");
+		return { query, location, places: [] };
 	}
 	for (let i = 0; i < 25; i++) {
 		const n = await p.locator('div[role="feed"] a.hfpxzc').count();
@@ -114,17 +198,6 @@ export async function maps({ query, location, limit = 20, at = null }) {
 		return true;
 	});
 	const raw = all.slice(0, limit + all.slice(0, limit).filter((x) => x.sponsored).length);
-	// The list cards carry no website or phone: open each place's panel for those (and the full address).
-	const links = p.locator('div[role="feed"] a.hfpxzc');
-	for (let i = 0; i < raw.length; i++) {
-		try {
-			await links.nth(i).click({ timeout: 8000 });
-			await p.waitForFunction((n) => [...document.querySelectorAll("h1")].some((h) => h.innerText.trim() === n), raw[i].name, { timeout: 8000 });
-			await sleep(700 + Math.random() * 600);
-			const d = await p.evaluate(placeFromPanel, raw[i].name);
-			if (d) raw[i] = { ...raw[i], website: d.website ?? raw[i].website, phone: d.phone ?? raw[i].phone, address: d.address ?? raw[i].address, category: raw[i].category ?? d.category, histogram: d.histogram, claimed: d.claimed };
-		} catch {}
-	}
 	// Ads are kept (flagged) but don't take a rank; tracking parameters come off the websites.
 	const clean = (u) => {
 		if (!u) return null;
@@ -136,8 +209,31 @@ export async function maps({ query, location, limit = 20, at = null }) {
 			return u;
 		}
 	};
-	let rank = 0;
-	return { query, location, ...(at ? { at } : {}), places: raw.map((x) => ({ rank: x.sponsored ? 0 : ++rank, ...x, ...coordsOf(x.mapsUrl), website: clean(x.website) })) };
+	const result = () => {
+		let rank = 0;
+		return { query, location, ...(at ? { at } : {}), places: raw.map((x) => ({ rank: x.sponsored ? 0 : ++rank, ...x, ...coordsOf(x.mapsUrl), website: clean(x.website) })) };
+	};
+	// On the server, panels that don't open mean the proxy's exit died after the page loaded (the list comes with the
+	// page). The attempt fails and carries the list as it is, which the job keeps if no other IP does better.
+	const panelsDead = () => Object.assign(new Error("shape: the place panels did not open"), { partial: result() });
+	// The list cards carry no website or phone: open each place's panel for those (and the full address).
+	const links = p.locator('div[role="feed"] a.hfpxzc');
+	let opened = 0;
+	for (let i = 0; i < raw.length; i++) {
+		if (UNATTENDED && i === 3 && !opened) throw panelsDead();
+		try {
+			await links.nth(i).click({ timeout: 8000 });
+			await p.waitForFunction((n) => [...document.querySelectorAll("h1")].some((h) => h.innerText.trim() === n), raw[i].name, { timeout: 8000 });
+			await sleep(700 + Math.random() * 600);
+			const d = await p.evaluate(placeFromPanel, raw[i].name);
+			if (d) {
+				opened++;
+				raw[i] = { ...raw[i], website: d.website ?? raw[i].website, phone: d.phone ?? raw[i].phone, address: d.address ?? raw[i].address, category: raw[i].category ?? d.category, histogram: d.histogram, claimed: d.claimed };
+			}
+		} catch {}
+	}
+	if (UNATTENDED && raw.length && !opened) throw panelsDead();
+	return result();
 }
 
 /** Maps place links carry the coordinates: ...!3d53.44!4d-2.19... */
@@ -146,16 +242,37 @@ export function coordsOf(u) {
 	return m ? { lat: Number(m[1]), lng: Number(m[2]) } : {};
 }
 
+/** A stored Maps link, only if it really is Google Maps: it comes from a CRM field anyone with access can edit. */
+function mapsLink(u) {
+	if (!u) return null;
+	try {
+		const x = new URL(u);
+		const h = x.hostname.toLowerCase();
+		const tld = "(com|[a-z]{2}|com?\\.[a-z]{2})";
+		const ok =
+			x.protocol === "https:" &&
+			((new RegExp(`^(www\\.)?google\\.${tld}$`).test(h) && x.pathname.startsWith("/maps")) ||
+				new RegExp(`^maps\\.google\\.${tld}$`).test(h) ||
+				h === "maps.app.goo.gl" ||
+				(h === "goo.gl" && x.pathname.startsWith("/maps")));
+		return ok ? `${x.origin}${x.pathname}?hl=en` : null;
+	} catch {
+		return null;
+	}
+}
+
 /** One place in depth: everything on its panel plus the reviews Google shows signed out (about 5). */
 export async function place({ mapsUrl, query }) {
+	const link = mapsLink(mapsUrl);
+	if (!link && !query) throw new Error("fatal: no Google Maps link or name to look up");
 	const p = await page();
-	await p.goto(mapsUrl ? `${mapsUrl.split("?")[0]}?hl=en` : `https://www.google.com/maps/search/${encodeURIComponent(query)}?hl=en`, { waitUntil: "domcontentloaded", timeout: 60000 });
+	await open(p, link ?? `https://www.google.com/maps/search/${encodeURIComponent(query)}?hl=en`, 60000);
 	await consent(p);
-	if (await blocked(p)) await waitOutCaptcha(p);
-	await p.locator("h1").last().waitFor({ timeout: 15000 }).catch(() => {});
+	await handleBlock(p);
+	await p.locator("h1").last().waitFor({ timeout: WAIT }).catch(() => {});
 	await sleep(1500);
 	const d = await p.evaluate(placeFromPanel, null);
-	if (!d) throw new Error("place page not found");
+	if (!d || (UNATTENDED && !isPlace(d))) throw new Error(UNATTENDED ? "shape: place page not found" : "place page not found");
 	let sample = [];
 	try {
 		await p.locator('button[role="tab"][aria-label^="Reviews"]').first().click({ timeout: 8000 });
@@ -296,18 +413,18 @@ export async function serp({ keyword, location, pages = 2 }) {
 	for (let i = 0; i < pages; i++) {
 		if (i) await sleep(8000 + Math.random() * 8000);
 		const url = `https://www.google.com/search?q=${encodeURIComponent(keyword)}&hl=en&gl=${gl}&pws=0&near=${encodeURIComponent(location)}${i ? `&start=${i * 10}` : ""}`;
-		await p.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+		await open(p, url, 45000);
 		await consent(p);
 		await sleep(1500 + Math.random() * 1000);
-		if (await blocked(p)) {
-			await waitOutCaptcha(p);
+		if (await handleBlock(p)) {
 			if (!/[?&]q=/.test(p.url())) await p.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
 			await sleep(2000);
 		}
 		// A hard block is not an empty result: fail the job so nothing false gets saved.
 		const head = `${await p.title().catch(() => "")} ${await p.evaluate(() => document.body?.innerText?.slice(0, 200) || "").catch(() => "")}`;
 		if (/Error 403|403\. That.s an error|does not have permission/i.test(head)) throw new Error("blocked: Google returned 403 for this IP, try again later");
-		await p.locator("#rso, #search").first().waitFor({ timeout: 15000 }).catch(() => {});
+		const loaded = await p.locator("#rso, #search").first().waitFor({ timeout: WAIT }).then(() => true).catch(() => false);
+		if (!loaded && UNATTENDED && !(await noSearchResults(p))) throw new Error("shape: the Google results page did not load");
 		const r = await p.evaluate(extract);
 		if (!i) local = r.local.slice(0, 3).map((l, k) => ({ position: k + 1, name: l.name, url: l.url, domain: domainOf(l.url) }));
 		const before = organic.length;
@@ -329,4 +446,30 @@ export async function serp({ keyword, location, pages = 2 }) {
 		if (organic.length === before) break;
 	}
 	return { keyword, location, organic: organic.slice(0, pages * 10), local };
+}
+
+// ---------- Server helpers ----------
+
+/** A screenshot of the page after a failure, since nobody watches the window on the server (newest 50 kept). */
+export async function debugShot(label) {
+	const p = ctx?.pages()[0];
+	if (!p) return;
+	try {
+		const dir = path.join(path.dirname(PROFILE), "debug");
+		fs.mkdirSync(dir, { recursive: true });
+		const name = `${new Date().toISOString().replace(/[:.]/g, "-")}-${String(label).replace(/[^\w-]+/g, "_").slice(0, 40)}.png`;
+		await p.screenshot({ path: path.join(dir, name), timeout: 10000 });
+		const shots = fs.readdirSync(dir).filter((f) => f.endsWith(".png")).sort();
+		for (const old of shots.slice(0, Math.max(0, shots.length - 50))) fs.rmSync(path.join(dir, old), { force: true });
+	} catch {}
+}
+
+/** The IP the sites see, from Chrome and from the Node side (two different hosts, so a proxy log tells them apart). */
+export async function whoami() {
+	const p = await page();
+	await p.goto("https://api.ipify.org?format=json", { waitUntil: "domcontentloaded", timeout: 45000 });
+	const chrome = JSON.parse(await p.evaluate(() => document.body.innerText)).ip;
+	const res = await p.context().request.get("https://api64.ipify.org?format=json", { timeout: 30000 });
+	const node = (await res.json()).ip;
+	return { chrome, node };
 }

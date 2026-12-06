@@ -10,6 +10,7 @@ import { computeFlesch, fleschLabel } from "./flesch";
 import { extractKeywords } from "./keywords";
 import { computeScores } from "./scorer";
 import { measurePerformance } from "./performance";
+import { proxiedFetch } from "@/lib/net";
 import type { SeoAnalysisResult, HeadingNode, PageSpeedMetrics, TitleStatus } from "./types";
 
 export async function analyzeSeo(rawUrl: string): Promise<SeoAnalysisResult> {
@@ -19,7 +20,7 @@ export async function analyzeSeo(rawUrl: string): Promise<SeoAnalysisResult> {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   const startTime = Date.now();
-  const response = await fetch(url, {
+  const response = await proxiedFetch(url, {
     signal: controller.signal,
     headers: {
       "User-Agent":
@@ -207,7 +208,7 @@ async function checkSitemap(pageUrl: string): Promise<boolean> {
     const origin = new URL(pageUrl).origin;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 5000);
-    const res = await fetch(`${origin}/sitemap.xml`, { method: "HEAD", signal: controller.signal, redirect: "follow" });
+    const res = await proxiedFetch(`${origin}/sitemap.xml`, { method: "HEAD", signal: controller.signal, redirect: "follow" });
     clearTimeout(timeout);
     return res.ok;
   } catch {

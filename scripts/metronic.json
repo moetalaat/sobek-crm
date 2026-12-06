@@ -1,0 +1,3670 @@
+{
+	"about": "The Metronic 9.5 files the screens use. Keenthemes sells Metronic under its own license, so they aren't in this repository: scripts/metronic.mjs puts them in place from your own download. from: where each one comes from, relative to the folder that holds metronic-tailwind-react-starter-kit, -demos and -concepts. edits: Sobek's changes to it as [line, lines removed, lines added].",
+	"files": [
+		{
+			"path": "public/media/brand-logos/facebook.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/facebook.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/facebook.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/facebook.svg"
+			],
+			"sha1": "f22d2e253626c4ef073048a761d2e73842d5f75f"
+		},
+		{
+			"path": "public/media/brand-logos/google.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/google.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/google.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/google.svg"
+			],
+			"sha1": "e744c508f34c311e5b3b5f420f7cd5f3c6b5799f"
+		},
+		{
+			"path": "public/media/brand-logos/instagram.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/instagram.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/instagram.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/instagram.svg"
+			],
+			"sha1": "dd5c1cda9674aa29927e374e77589c639b23d857"
+		},
+		{
+			"path": "public/media/brand-logos/linkedin.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/linkedin.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/linkedin.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/linkedin.svg"
+			],
+			"sha1": "c6f707b26f950d64de497625e644198b19ae182c"
+		},
+		{
+			"path": "public/media/brand-logos/tiktok-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/tiktok-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/tiktok-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/tiktok-dark.svg"
+			],
+			"sha1": "c6b91fb0a020c385a6c3ae6d0c38c02f8fa087a6"
+		},
+		{
+			"path": "public/media/brand-logos/tiktok.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/tiktok.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/tiktok.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/tiktok.svg"
+			],
+			"sha1": "edc392afac1daff20ffb6a577fb2d49a92b2c4ad"
+		},
+		{
+			"path": "public/media/brand-logos/whatsapp.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/whatsapp.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/whatsapp.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/whatsapp.svg"
+			],
+			"sha1": "04b5b45992337a545d184f72e10ae1d5c5ceccff"
+		},
+		{
+			"path": "public/media/brand-logos/x-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/x-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/x-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/x-dark.svg"
+			],
+			"sha1": "ada2a402cfac699bb27ac5ae4b8dbb4b6b7ea14b"
+		},
+		{
+			"path": "public/media/brand-logos/x.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/x.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/x.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/x.svg"
+			],
+			"sha1": "3d380221332a2f7b386bb4631c878e89075f2c9f"
+		},
+		{
+			"path": "public/media/brand-logos/youtube.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/youtube.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/youtube.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/youtube.svg"
+			],
+			"sha1": "46569401ecb4e50287821753347fd15a9f9308ba"
+		},
+		{
+			"path": "public/media/file-types/ai.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/ai.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/ai.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/ai.svg"
+			],
+			"sha1": "9e8d28a8e961aebc5ae06cd3ec9dba38c915dd1c"
+		},
+		{
+			"path": "public/media/file-types/apk.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/apk.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/apk.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/apk.svg"
+			],
+			"sha1": "db2d8c2b63512000a5bddf4fbe701c3cbd40bca9"
+		},
+		{
+			"path": "public/media/file-types/css.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/css.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/css.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/css.svg"
+			],
+			"sha1": "4a40cfb0f52bc36580e3880935a8fe9580b9cf22"
+		},
+		{
+			"path": "public/media/file-types/disc.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/disc.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/disc.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/disc.svg"
+			],
+			"sha1": "88d7babb7ea7a29603ebbcb8d322e55e34aae9d3"
+		},
+		{
+			"path": "public/media/file-types/doc.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/doc.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/doc.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/doc.svg"
+			],
+			"sha1": "e844755b0e78210530e33bc3516872e6b0616d68"
+		},
+		{
+			"path": "public/media/file-types/excel.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/excel.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/excel.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/excel.svg"
+			],
+			"sha1": "dd11ab5dde8f146fd8fc3d20b56d24510cc505e6"
+		},
+		{
+			"path": "public/media/file-types/figma.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/brand-logos/figma.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/brand-logos/figma.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/brand-logos/figma.svg"
+			],
+			"sha1": "52d3f26a57d4f713a3dc87b1e2d2c75ec826b9ea"
+		},
+		{
+			"path": "public/media/file-types/font.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/font.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/font.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/font.svg"
+			],
+			"sha1": "a784aabf1b4cb3844836bb5bdd305ae83593927a"
+		},
+		{
+			"path": "public/media/file-types/image.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/image.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/image.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/image.svg"
+			],
+			"sha1": "7585f583eac2e93ab53e17c815232cabee2736a3"
+		},
+		{
+			"path": "public/media/file-types/iso.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/iso.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/iso.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/iso.svg"
+			],
+			"sha1": "c8d37278eb2989930bb9991d57cb4a05d4624f79"
+		},
+		{
+			"path": "public/media/file-types/javascript.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/javascript.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/javascript.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/javascript.svg"
+			],
+			"sha1": "3f6aa78515d2dc2f19c3c5ff396d9f22ff330f29"
+		},
+		{
+			"path": "public/media/file-types/js.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/js.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/js.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/js.svg"
+			],
+			"sha1": "9d9ccc1ca104129045d723e3ca6473c52c6e1317"
+		},
+		{
+			"path": "public/media/file-types/mail-1.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/mail-1.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/mail-1.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/mail-1.svg"
+			],
+			"sha1": "0c1b0f77ae603664989988c9d2d4dd155e4b29b4"
+		},
+		{
+			"path": "public/media/file-types/mail.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/mail.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/mail.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/mail.svg"
+			],
+			"sha1": "2b7cc71b400682bd2688848c321ab929f8ea872a"
+		},
+		{
+			"path": "public/media/file-types/mp3.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/mp3.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/mp3.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/mp3.svg"
+			],
+			"sha1": "3f4f2056ed7f9161cda865e6c6d1faeb8106abea"
+		},
+		{
+			"path": "public/media/file-types/music.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/music.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/music.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/music.svg"
+			],
+			"sha1": "605619f475e937b9b076aeb1c7d28fd917384111"
+		},
+		{
+			"path": "public/media/file-types/pdf.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/pdf.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/pdf.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/pdf.svg"
+			],
+			"sha1": "a4277e590521a8f8e21f6dc74ae13bba98097878"
+		},
+		{
+			"path": "public/media/file-types/php.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/php.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/php.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/php.svg"
+			],
+			"sha1": "b0931d5655bd0daa349cad2f0eb0208da69bdcf0"
+		},
+		{
+			"path": "public/media/file-types/powerpoint.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/powerpoint.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/powerpoint.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/powerpoint.svg"
+			],
+			"sha1": "f6014cec74f08a283731d3779ee42a246c706674"
+		},
+		{
+			"path": "public/media/file-types/ppt.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/ppt.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/ppt.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/ppt.svg"
+			],
+			"sha1": "20a4df29b230a9ec777f4615aab347fc4a8af49f"
+		},
+		{
+			"path": "public/media/file-types/psd.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/psd.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/psd.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/psd.svg"
+			],
+			"sha1": "7fa69f654baaf428f23ed522706a571a04c46a79"
+		},
+		{
+			"path": "public/media/file-types/record.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/record.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/record.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/record.svg"
+			],
+			"sha1": "01c0bbee2c5f73595469eca60a65e1ba6c4f0bd1"
+		},
+		{
+			"path": "public/media/file-types/sql.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/sql.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/sql.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/sql.svg"
+			],
+			"sha1": "94ccce527f25c649a277ef92d05de0562d3d889f"
+		},
+		{
+			"path": "public/media/file-types/svg.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/svg.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/svg.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/svg.svg"
+			],
+			"sha1": "05cf4aafd3877cd14fa34e7ef67a709698cf8413"
+		},
+		{
+			"path": "public/media/file-types/text.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/text.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/text.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/text.svg"
+			],
+			"sha1": "7a548db201abad445e1d236a41e2118a73bfac3b"
+		},
+		{
+			"path": "public/media/file-types/ttf.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/ttf.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/ttf.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/ttf.svg"
+			],
+			"sha1": "76e11428e67f9ef9179b9feeced2dc0f319188b6"
+		},
+		{
+			"path": "public/media/file-types/txt.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/txt.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/txt.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/txt.svg"
+			],
+			"sha1": "1665e315786619180f1c1f95851e0b0d8cbb13d5"
+		},
+		{
+			"path": "public/media/file-types/vector.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/vector.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/vector.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/vector.svg"
+			],
+			"sha1": "9905d91753efd05dac2b2e4231cf9e9ff4c21624"
+		},
+		{
+			"path": "public/media/file-types/video-1.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/video-1.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/video-1.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/video-1.svg"
+			],
+			"sha1": "5a2079a7bb13693884031d3c6f83cfffb63a7a84"
+		},
+		{
+			"path": "public/media/file-types/video.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/video.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/video.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/video.svg"
+			],
+			"sha1": "51fb9c841f04702cd1204997561bf2651e755f44"
+		},
+		{
+			"path": "public/media/file-types/word.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/word.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/word.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/word.svg"
+			],
+			"sha1": "9aea6cbb3b0981e808f398ea6122975a0ce740c0"
+		},
+		{
+			"path": "public/media/file-types/xls.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/xls.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/xls.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/xls.svg"
+			],
+			"sha1": "cbce442ee55fcf23bea6dfb5691fde2db09b1690"
+		},
+		{
+			"path": "public/media/file-types/zip.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/file-types/zip.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/file-types/zip.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/file-types/zip.svg"
+			],
+			"sha1": "b645eaea4416d1ec0a1a5e1a61c5a6b8b40b7af1"
+		},
+		{
+			"path": "public/media/illustrations/1-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/1-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/1-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/1-dark.svg"
+			],
+			"sha1": "7b83ca58205b09375eb204e1191b06cfe5178fcd"
+		},
+		{
+			"path": "public/media/illustrations/1.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/1.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/1.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/1.svg"
+			],
+			"sha1": "297fc2a994029d485542f5dfac8663c175ecd9ca"
+		},
+		{
+			"path": "public/media/illustrations/10-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/10-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/10-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/10-dark.svg"
+			],
+			"sha1": "6cbc37a4af6f61e0cc1d17990d7f205970e68d63"
+		},
+		{
+			"path": "public/media/illustrations/10.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/10.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/10.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/10.svg"
+			],
+			"sha1": "e95cde7c25cb981e7f488b7896c30699fa9024b7"
+		},
+		{
+			"path": "public/media/illustrations/11-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/11-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/11-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/11-dark.svg"
+			],
+			"sha1": "64377c3cd26a1d63a4956b2f674f90306b4035c0"
+		},
+		{
+			"path": "public/media/illustrations/11.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/11.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/11.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/11.svg"
+			],
+			"sha1": "4bdf7d53775fcdece681c0ef4d9d5ec38a72adab"
+		},
+		{
+			"path": "public/media/illustrations/12.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/12.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/12.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/12.svg"
+			],
+			"sha1": "11be3f1b162001fd7486fcf5304e855b37162825"
+		},
+		{
+			"path": "public/media/illustrations/13.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/13.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/13.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/13.svg"
+			],
+			"sha1": "1cdd1e637bec13d81eda7cf0fa4ca1ca8f4321de"
+		},
+		{
+			"path": "public/media/illustrations/14.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/14.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/14.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/14.svg"
+			],
+			"sha1": "e9ba2bfac735ae36d848eb04b8d4cca20756fbb4"
+		},
+		{
+			"path": "public/media/illustrations/15.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/15.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/15.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/15.svg"
+			],
+			"sha1": "39dd1b7661854b7226a27c342db654de3bb75403"
+		},
+		{
+			"path": "public/media/illustrations/16.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/16.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/16.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/16.svg"
+			],
+			"sha1": "fe36567bd752b0f57685608efb74aec0eb191d6b"
+		},
+		{
+			"path": "public/media/illustrations/17.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/17.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/17.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/17.svg"
+			],
+			"sha1": "a189e8d3642ad28b2a4fe48daa150d444bfcc46e"
+		},
+		{
+			"path": "public/media/illustrations/18-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/18-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/18-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/18-dark.svg"
+			],
+			"sha1": "4dfa3b05ee0de073e7a07dfb998c64eca64bd246"
+		},
+		{
+			"path": "public/media/illustrations/18.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/18.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/18.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/18.svg"
+			],
+			"sha1": "b97c157ebe444f2d2afd17a00377881b8c8092ce"
+		},
+		{
+			"path": "public/media/illustrations/19-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/19-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/19-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/19-dark.svg"
+			],
+			"sha1": "698ba2c602c9c84652634149017ad6ec60306b49"
+		},
+		{
+			"path": "public/media/illustrations/19.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/19.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/19.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/19.svg"
+			],
+			"sha1": "292f0f61cda5fcea5296afd01687563077c0f38c"
+		},
+		{
+			"path": "public/media/illustrations/2-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/2-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/2-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/2-dark.svg"
+			],
+			"sha1": "b471218070a1dd8ecca14e312e136456b29391de"
+		},
+		{
+			"path": "public/media/illustrations/2.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/2.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/2.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/2.svg"
+			],
+			"sha1": "c760531d73c538bb18e7bc4402f1d643cbd02fa9"
+		},
+		{
+			"path": "public/media/illustrations/20-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/20-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/20-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/20-dark.svg"
+			],
+			"sha1": "7ba9308fc9292aee196787c4de9ba32e046f96df"
+		},
+		{
+			"path": "public/media/illustrations/20.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/20.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/20.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/20.svg"
+			],
+			"sha1": "b5b4198234a688749b94a14c77c07abc3936256d"
+		},
+		{
+			"path": "public/media/illustrations/21-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/21-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/21-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/21-dark.svg"
+			],
+			"sha1": "535877418edb72cf5967dd3d303868cf66b299ba"
+		},
+		{
+			"path": "public/media/illustrations/21.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/21.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/21.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/21.svg"
+			],
+			"sha1": "d70bf7668fcf01f4e9f1dde6b228f6e02c219e80"
+		},
+		{
+			"path": "public/media/illustrations/22-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/22-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/22-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/22-dark.svg"
+			],
+			"sha1": "ebb5a615873bf2babc6c7455fb5cc9bc912a24a1"
+		},
+		{
+			"path": "public/media/illustrations/22.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/22.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/22.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/22.svg"
+			],
+			"sha1": "2101729291aae2433f49b2f217cfd226acadd481"
+		},
+		{
+			"path": "public/media/illustrations/23-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/23-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/23-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/23-dark.svg"
+			],
+			"sha1": "2eeaad023b7deeb84c4cdc555858ebb549c814ee"
+		},
+		{
+			"path": "public/media/illustrations/23.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/23.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/23.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/23.svg"
+			],
+			"sha1": "0e0ebd87c41bf37d1b1e6c45e96e765f7e7d6a10"
+		},
+		{
+			"path": "public/media/illustrations/24.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/24.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/24.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/24.svg"
+			],
+			"sha1": "1fd5a2f0337898a74784e11e52910cdeb8d2781c"
+		},
+		{
+			"path": "public/media/illustrations/25.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/25.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/25.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/25.svg"
+			],
+			"sha1": "e8faa0b35d83959beb6803d6fa6f0eb3b738911b"
+		},
+		{
+			"path": "public/media/illustrations/26.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/26.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/26.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/26.svg"
+			],
+			"sha1": "5f513d5f01e255647fe1536bfb6a0911849fb5fb"
+		},
+		{
+			"path": "public/media/illustrations/27.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/27.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/27.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/27.svg"
+			],
+			"sha1": "74f6aff037fd86946f2875f3199e32cbc12fc86c"
+		},
+		{
+			"path": "public/media/illustrations/28-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/28-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/28-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/28-dark.svg"
+			],
+			"sha1": "f032bcf3dec6f7ecffff5b85bd28890c31d1159e"
+		},
+		{
+			"path": "public/media/illustrations/28.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/28.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/28.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/28.svg"
+			],
+			"sha1": "0193c71f40f75b0d383165bc87bf7e844bb12788"
+		},
+		{
+			"path": "public/media/illustrations/29-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/29-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/29-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/29-dark.svg"
+			],
+			"sha1": "dc3264a5d810c64780f8c444edc587bb395744d8"
+		},
+		{
+			"path": "public/media/illustrations/29.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/29.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/29.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/29.svg"
+			],
+			"sha1": "84532fe478ee8f130e1302596ce5ee73933cfa18"
+		},
+		{
+			"path": "public/media/illustrations/3-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/3-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/3-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/3-dark.svg"
+			],
+			"sha1": "3a1a05b341ddc51676b63a64732c6add333bac6b"
+		},
+		{
+			"path": "public/media/illustrations/3.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/3.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/3.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/3.svg"
+			],
+			"sha1": "bf145d9b236992a1d97985424d372821aeb3de65"
+		},
+		{
+			"path": "public/media/illustrations/30-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/30-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/30-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/30-dark.svg"
+			],
+			"sha1": "e3f884f9c40fe807779f5428a83654f1f5894f0c"
+		},
+		{
+			"path": "public/media/illustrations/30.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/30.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/30.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/30.svg"
+			],
+			"sha1": "69df39d6b1f04a8850ae6b291b58b340e8ab3161"
+		},
+		{
+			"path": "public/media/illustrations/31-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/31-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/31-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/31-dark.svg"
+			],
+			"sha1": "aba81e25de3247f46353fbd94e54cbbb6285f54b"
+		},
+		{
+			"path": "public/media/illustrations/31.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/31.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/31.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/31.svg"
+			],
+			"sha1": "fada281cbfbfbbca83d9fa6cbd4cf45b4c8cf526"
+		},
+		{
+			"path": "public/media/illustrations/32-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/32-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/32-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/32-dark.svg"
+			],
+			"sha1": "794c3bf622735a7aef26150320ace370ebc94f07"
+		},
+		{
+			"path": "public/media/illustrations/32.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/32.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/32.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/32.svg"
+			],
+			"sha1": "19f0d77c8b748ea4d917cfd910b01b8f17df17bc"
+		},
+		{
+			"path": "public/media/illustrations/33-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/33-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/33-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/33-dark.svg"
+			],
+			"sha1": "01c1cbbc985318a2a5d3f19ce5eb3de994181fe4"
+		},
+		{
+			"path": "public/media/illustrations/33.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/33.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/33.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/33.svg"
+			],
+			"sha1": "7463972daf86992f5a5a706ba8fb0171d63c3a38"
+		},
+		{
+			"path": "public/media/illustrations/34-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/34-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/34-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/34-dark.svg"
+			],
+			"sha1": "4c19cff0479386c94e61187d8a4b22314a0f8ca2"
+		},
+		{
+			"path": "public/media/illustrations/34.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/34.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/34.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/34.svg"
+			],
+			"sha1": "e2f451fed39a056644add51f28d69f1c9aa19867"
+		},
+		{
+			"path": "public/media/illustrations/35-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/35-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/35-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/35-dark.svg"
+			],
+			"sha1": "993c1e998ce669ca8e19008e34ab8e027038761b"
+		},
+		{
+			"path": "public/media/illustrations/35.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/35.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/35.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/35.svg"
+			],
+			"sha1": "f46d28de4a739ca0b71800ab47dc4702948b22fe"
+		},
+		{
+			"path": "public/media/illustrations/4-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/4-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/4-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/4-dark.svg"
+			],
+			"sha1": "72f3c9dbd3b01ce545b7dc5276f0d454b5775afe"
+		},
+		{
+			"path": "public/media/illustrations/4.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/4.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/4.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/4.svg"
+			],
+			"sha1": "d47ef5b5ef00bcd72c5b5b780fe9dc37e4b15a5d"
+		},
+		{
+			"path": "public/media/illustrations/5-dark.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/5-dark.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/5-dark.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/5-dark.svg"
+			],
+			"sha1": "0abc13385b3ece5ef723a7ec868d6916b54e9b93"
+		},
+		{
+			"path": "public/media/illustrations/5.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/5.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/5.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/5.svg"
+			],
+			"sha1": "bae46545e5bd5b3825a5a26c78715c1d131b4443"
+		},
+		{
+			"path": "public/media/illustrations/6.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/6.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/6.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/6.svg"
+			],
+			"sha1": "25c92dbd7986df677f3f5aacc755ad977eefb0cc"
+		},
+		{
+			"path": "public/media/illustrations/7.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/7.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/7.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/7.svg"
+			],
+			"sha1": "cf4531ce99d91f3261322b0354ae528d5ad5c1e9"
+		},
+		{
+			"path": "public/media/illustrations/8.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/8.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/8.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/8.svg"
+			],
+			"sha1": "4220973a2e1726080bb68dbe2b2f9c6dcd0cf47e"
+		},
+		{
+			"path": "public/media/illustrations/9.svg",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/illustrations/9.svg",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/illustrations/9.svg",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/illustrations/9.svg"
+			],
+			"sha1": "22f779d7758370eb60abf01114643e8580434e39"
+		},
+		{
+			"path": "public/media/images/2600x1200/bg-10-dark.png",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/images/2600x1200/bg-10-dark.png",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/images/2600x1200/bg-10-dark.png",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/images/2600x1200/bg-10-dark.png"
+			],
+			"sha1": "38f05a037733392f4611d7fb059739560982fe68"
+		},
+		{
+			"path": "public/media/images/2600x1200/bg-10.png",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/public/media/images/2600x1200/bg-10.png",
+				"metronic-tailwind-react-demos/typescript/nextjs/public/media/images/2600x1200/bg-10.png",
+				"metronic-tailwind-react-concepts/typescript/nextjs/public/media/images/2600x1200/bg-10.png"
+			],
+			"sha1": "dce83f7ac7953d168a08a7a358068a0b95080771"
+		},
+		{
+			"path": "src/app/(auth)/layouts/classic.tsx",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/app/(auth)/layouts/classic.tsx"
+			],
+			"sha1": "3796b902b8fc445a769fe1e9ac6ee5218aa34374",
+			"fromSha1": "3a586d93fc9efc333d88205efac18b2880703a29",
+			"edits": [
+				[
+					4,
+					0,
+					[
+						"import { Logo } from '@/components/Logo';"
+					]
+				],
+				[
+					20,
+					6,
+					[
+						"          <Link href=\"/crm\">",
+						"            <Logo size={18} />"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/components/chat-message.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/components/chat-message.tsx"
+			],
+			"sha1": "e62a56af2b5aac3edfbca660168f482899e532d6",
+			"fromSha1": "5b0b90ccdf8e2fcc872e6a01b79ab5bfaa22a2b9",
+			"edits": [
+				[
+					3,
+					13,
+					[
+						"import { Avatar, AvatarFallback } from \"@/components/ui/avatar\";",
+						"import { Bot } from \"lucide-react\";",
+						"import { BRAND } from \"@/brand\";",
+						"import { initials } from \"@/app/crm/components/chat/chat-transcript\";"
+					]
+				],
+				[
+					17,
+					1,
+					[]
+				],
+				[
+					19,
+					1,
+					[
+						"export function ChatMessage({ role, timestamp, isStreaming, children }: ChatMessageProps) {"
+					]
+				],
+				[
+					22,
+					147,
+					[]
+				],
+				[
+					177,
+					6,
+					[
+						"        <Avatar className=\"size-9\" title={BRAND.owner}>",
+						"          <AvatarFallback>{initials(BRAND.owner)}</AvatarFallback>"
+					]
+				],
+				[
+					185,
+					1,
+					[
+						"        <Avatar className=\"size-8 shrink-0\" title={BRAND.agent}>"
+					]
+				],
+				[
+					194,
+					1,
+					[
+						"          \"flex flex-col gap-1 flex-1 min-w-0\","
+					]
+				],
+				[
+					200,
+					1,
+					[
+						"            \"rounded-2xl px-5 py-3.5 text-sm shadow-sm relative group min-w-0\","
+					]
+				],
+				[
+					206,
+					2,
+					[
+						"          <span className=\"sr-only\">{isUser ? BRAND.owner : BRAND.agent}: </span>",
+						"          <div className={cn(\"text-sm\", isUser && \"whitespace-pre-wrap break-words\")}>",
+						"            {children}"
+					]
+				],
+				[
+					212,
+					60,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/components/chat-messages.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/components/chat-messages.tsx"
+			],
+			"sha1": "40f804a377c66de420b765d25d3f20c917be1c57",
+			"fromSha1": "c4ada220f15d1bccba77c909d10000882a1cbe0a",
+			"edits": [
+				[
+					21,
+					1,
+					[
+						"          >",
+						"            {message.content}",
+						"          </ChatMessage>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/components/chat-starter-header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/components/chat-starter-header.tsx"
+			],
+			"sha1": "41bc36b78fc8050cfe41d29de919ab6ca49a5aa9",
+			"fromSha1": "09765db5034a9cbe08c1a65fd40da307cd72a1ed",
+			"edits": [
+				[
+					22,
+					1,
+					[
+						"          How can I help?"
+					]
+				],
+				[
+					24,
+					3,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/components/chat-starter-input.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/components/chat-starter-input.tsx"
+			],
+			"sha1": "a910e16c32851ae8cecd9f72ad37e85db3240b56",
+			"fromSha1": "8d21687838d5477892be49326087bc25820cb57a",
+			"edits": [
+				[
+					0,
+					1,
+					[
+						"import { useLayoutEffect, useRef } from \"react\";"
+					]
+				],
+				[
+					2,
+					9,
+					[
+						"import { Textarea } from \"@/components/ui/textarea\";"
+					]
+				],
+				[
+					12,
+					7,
+					[
+						"import { ArrowUp, Square } from \"lucide-react\";",
+						"import { composerKeyDown, growTextarea } from \"@/app/crm/components/chat/chat-composer\";"
+					]
+				],
+				[
+					24,
+					3,
+					[
+						"  onStop: () => void;",
+						"  busy: boolean;",
+						"  disabled?: boolean;",
+						"  placeholder: string;"
+					]
+				],
+				[
+					34,
+					3,
+					[
+						"  onStop,",
+						"  busy,",
+						"  disabled = false,",
+						"  placeholder,"
+					]
+				],
+				[
+					39,
+					6,
+					[
+						"  const box = useRef<HTMLTextAreaElement>(null);",
+						"",
+						"  useLayoutEffect(() => {",
+						"    if (box.current) growTextarea(box.current);",
+						"  }, [message]);"
+					]
+				],
+				[
+					53,
+					2,
+					[
+						"        <Textarea",
+						"          ref={box}",
+						"          rows={1}",
+						"          autoFocus",
+						"          data-chat-input"
+					]
+				],
+				[
+					57,
+					3,
+					[
+						"          onKeyDown={(e) => composerKeyDown(e, onSend)}",
+						"          placeholder={placeholder}",
+						"          className=\"flex-1 border-0 bg-transparent shadow-none focus-visible:ring-0 placeholder:text-muted-foreground h-auto min-h-0 resize-none px-0 text-sm py-2\""
+					]
+				],
+				[
+					62,
+					70,
+					[
+						"        <div className=\"flex items-center justify-end mt-2\">",
+						"          {busy ? ("
+					]
+				],
+				[
+					133,
+					1,
+					[
+						"              variant=\"secondary\""
+					]
+				],
+				[
+					135,
+					1,
+					[
+						"              className=\"size-9 rounded-xl transition-all\"",
+						"              aria-label=\"Stop\"",
+						"              onClick={() => {",
+						"                onStop();",
+						"                // Stop gives way to Send under the pointer: the box keeps the focus for the next message.",
+						"                box.current?.focus();",
+						"              }}"
+					]
+				],
+				[
+					137,
+					1,
+					[
+						"              <Square className=\"size-4\" />"
+					]
+				],
+				[
+					139,
+					3,
+					[
+						"          ) : ("
+					]
+				],
+				[
+					149,
+					0,
+					[
+						"              aria-label=\"Send\""
+					]
+				],
+				[
+					150,
+					1,
+					[
+						"              disabled={disabled || !message.trim()}"
+					]
+				],
+				[
+					152,
+					1,
+					[
+						"              <ArrowUp className=\"size-4\" />"
+					]
+				],
+				[
+					154,
+					1,
+					[
+						"          )}"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/components/chat-starter.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/components/chat-starter.tsx"
+			],
+			"sha1": "770bab0e4d84b98547e7356be5c8413f55fe2412",
+			"fromSha1": "e39268aa511edce382aac1f5711c383675bb56db",
+			"edits": [
+				[
+					5,
+					1,
+					[]
+				],
+				[
+					8,
+					2,
+					[]
+				],
+				[
+					12,
+					0,
+					[
+						"  busy,",
+						"  disabled = false,",
+						"  placeholder,"
+					]
+				],
+				[
+					13,
+					3,
+					[
+						"  onStop,"
+					]
+				],
+				[
+					20,
+					3,
+					[]
+				],
+				[
+					24,
+					2,
+					[
+						"    if (!message.trim() || busy || disabled) return;",
+						"    onSend(message.trim());"
+					]
+				],
+				[
+					44,
+					3,
+					[
+						"          onStop={onStop}",
+						"          busy={busy}",
+						"          disabled={disabled}",
+						"          placeholder={placeholder}"
+					]
+				],
+				[
+					49,
+					4,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/types/chat.ts",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/types/chat.ts"
+			],
+			"sha1": "7e18601e831a85b71f65e32fe79eee4bd11a77e8",
+			"fromSha1": "813fc3b2de3d4a9b07d6820442700d1b770fbcea",
+			"edits": [
+				[
+					11,
+					0,
+					[
+						"  mark?: string;"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/app/ai/types/index.ts",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/types/index.ts"
+			],
+			"sha1": "7f861156a4a9c860fa38c4e417f2e64de8a555b2"
+		},
+		{
+			"path": "src/app/ai/types/pages.ts",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/ai/types/pages.ts"
+			],
+			"sha1": "5e8e3cf3f1f57335344dc2eb9e70cb0b7891e515",
+			"fromSha1": "8c5d33614e928f50a4af63ea748b219a79bdebc9",
+			"edits": [
+				[
+					22,
+					4,
+					[
+						"  busy: boolean;",
+						"  disabled?: boolean;",
+						"  placeholder: string;",
+						"  onSend: (message: string) => void;",
+						"  onStop: () => void;"
+					]
+				],
+				[
+					38,
+					1,
+					[
+						"  content?: string;"
+					]
+				],
+				[
+					41,
+					0,
+					[
+						"  children: ReactNode;"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/app/crm/config/types.ts",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/app/crm/config/types.ts"
+			],
+			"sha1": "2f455a5368428a4d0cac2b03f70b086f9a67a9b5",
+			"fromSha1": "1a28d74e0393ced3e32307422206e5140de5dc31",
+			"edits": [
+				[
+					8,
+					0,
+					[
+						"  heading?: string;"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/chats-context.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/chats-context.tsx"
+			],
+			"sha1": "613fa7f3492a67f0ba676a8ab69f78949c71a44a",
+			"fromSha1": "f60c9900fc29ef291b6cdea1982ed27b9ec32e9f",
+			"edits": [
+				[
+					4,
+					0,
+					[
+						"  useEffect,"
+					]
+				],
+				[
+					7,
+					1,
+					[]
+				],
+				[
+					12,
+					0,
+					[
+						"  onDelete: (chatId: string) => void;"
+					]
+				],
+				[
+					17,
+					0,
+					[
+						"  initialChats: ChatThread[];",
+						"  onDelete: (chatId: string) => void;"
+					]
+				],
+				[
+					20,
+					2,
+					[
+						"export function ChatsProvider({ initialChats, onDelete, children }: ChatsProviderProps) {",
+						"  const [chats, setChats] = useState<ChatThread[]>(initialChats);",
+						"",
+						"  // New rows from the server (a refresh after a reply, a delete) replace the list.",
+						"  useEffect(() => {",
+						"    setChats(initialChats);",
+						"  }, [initialChats]);"
+					]
+				],
+				[
+					24,
+					1,
+					[
+						"    <ChatsContext.Provider value={{ chats, setChats, onDelete }}>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/context.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-38/components/context.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/context.tsx"
+			],
+			"sha1": "e3bdb1a8e08c0e8e061b00e94f93128a8eb9958d"
+		},
+		{
+			"path": "src/components/layouts/ai/components/header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/header.tsx"
+			],
+			"sha1": "05619f84390ef219917cb0a26a785fa2da9e2fff",
+			"fromSha1": "390307d2ff4352b00412fc9e81a83c604f99021e",
+			"edits": [
+				[
+					11,
+					1,
+					[
+						"import { Logo } from '@/components/Logo';"
+					]
+				],
+				[
+					14,
+					1,
+					[
+						"import { usePathname, useSearchParams } from 'next/navigation';"
+					]
+				],
+				[
+					18,
+					0,
+					[
+						"  const search = useSearchParams().toString();"
+					]
+				],
+				[
+					20,
+					1,
+					[
+						"  // Close sheet when route changes (a chat pick only changes the query)"
+					]
+				],
+				[
+					23,
+					1,
+					[
+						"  }, [pathname, search]);"
+					]
+				],
+				[
+					29,
+					13,
+					[
+						"          {/* Brand: the way back to the CRM */}",
+						"          <Link href=\"/crm\" className=\"flex items-center gap-2\">",
+						"            <Logo size={14} />"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/new-chat-button.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/new-chat-button.tsx"
+			],
+			"sha1": "f00da3eec93d5675fc408d0df61e80256c8ded77",
+			"fromSha1": "a494e63807cc3ccf8ee2937d761cfab10ee74c11",
+			"edits": [
+				[
+					14,
+					1,
+					[
+						"    router.push(\"/crm/assistant\");"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/new-chat-context.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/new-chat-context.tsx"
+			],
+			"sha1": "34ee83b1333c1fbd865a7698ac94cc73a9382446"
+		},
+		{
+			"path": "src/components/layouts/ai/components/pinned-chats.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/pinned-chats.tsx"
+			],
+			"sha1": "61935189ed219d8d8f6c65fe1cc798c73f3b08a9",
+			"fromSha1": "920e6bec5d51743811bc2dd74c5d5c2623a42d35",
+			"edits": [
+				[
+					5,
+					1,
+					[
+						"import Link from \"next/link\";"
+					]
+				],
+				[
+					10,
+					1,
+					[]
+				],
+				[
+					13,
+					2,
+					[
+						"export function PinnedChats({ selectedChat }: PinnedChatsProps) {"
+					]
+				],
+				[
+					23,
+					5,
+					[]
+				],
+				[
+					29,
+					1,
+					[
+						"    <div className=\"space-y-2\" data-chat-list=\"pinned\">"
+					]
+				],
+				[
+					38,
+					1,
+					[
+						"            asChild"
+					]
+				],
+				[
+					44,
+					10,
+					[
+						"            <Link href={`/crm/assistant?chat=${chat.id}`}>",
+						"              <div className=\"flex-1 min-w-0 text-start\">",
+						"                <h4 className=\"text-sm font-medium mb-1 truncate\">",
+						"                  {chat.title}",
+						"                </h4>",
+						"                <div className=\"flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground text-xs\">",
+						"                  {chat.mark ? <img src={chat.mark} alt=\"\" className=\"size-3.5 shrink-0 dark:[&[src$='#mono']]:invert\" /> : null}",
+						"                  <Badge variant=\"success\" appearance=\"outline\" size=\"sm\">",
+						"                    {chat.model}",
+						"                  </Badge>",
+						"                  <span className=\"text-muted-foreground/70\">•</span>",
+						"                  <span>{chat.timestamp}</span>",
+						"                </div>"
+					]
+				],
+				[
+					55,
+					2,
+					[
+						"              <ChevronRight className=\"size-3.5 text-muted-foreground/60 group-hover:text-foreground transition-colors opacity-0 group-hover:opacity-80\" />",
+						"            </Link>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/recent-chats.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/recent-chats.tsx"
+			],
+			"sha1": "2baef0d31f8961ce12d3f188e60e3ecfc9c72923",
+			"fromSha1": "f97f66e7bafcf004de7c04f27460bc45cb126209",
+			"edits": [
+				[
+					10,
+					1,
+					[]
+				],
+				[
+					16,
+					0,
+					[
+						"import Link from \"next/link\";"
+					]
+				],
+				[
+					18,
+					2,
+					[]
+				],
+				[
+					21,
+					0,
+					[
+						"import { copyText } from \"@/lib/copyText\";",
+						"import { notify } from \"@/app/crm/components/common/notify\";",
+						"import { pinChat } from \"@/app/crm/lib/pins\";"
+					]
+				],
+				[
+					24,
+					1,
+					[]
+				],
+				[
+					31,
+					1,
+					[]
+				],
+				[
+					34,
+					1,
+					[]
+				],
+				[
+					39,
+					1,
+					[]
+				],
+				[
+					42,
+					1,
+					[]
+				],
+				[
+					47,
+					1,
+					[]
+				],
+				[
+					58,
+					1,
+					[
+						"        asChild"
+					]
+				],
+				[
+					60,
+					1,
+					[
+						"          \"bg-transparent! justify-start text-foreground/80 flex-1 min-w-0 p-0 h-auto text-xs\","
+					]
+				],
+				[
+					63,
+					2,
+					[
+						"        <Link href={`/crm/assistant?chat=${chat.id}`} aria-current={isSelected ? \"page\" : undefined}>",
+						"          {chat.mark ? (",
+						"            <img src={chat.mark} alt=\"\" className=\"size-4 shrink-0 dark:[&[src$='#mono']]:invert\" />",
+						"          ) : (",
+						"            <Icon className=\"size-4 shrink-0 text-muted-foreground/60\" />",
+						"          )}",
+						"          <span className=\"text-sm font-medium truncate text-start\">{chat.title}</span>",
+						"        </Link>"
+					]
+				],
+				[
+					71,
+					2,
+					[
+						"            aria-label={`Actions for ${chat.title}`}",
+						"            className=\"ms-auto opacity-0 group-hover:opacity-100 focus-visible:opacity-100 data-[state=open]:opacity-100 transition-opacity size-6 -me-1\""
+					]
+				],
+				[
+					78,
+					11,
+					[]
+				],
+				[
+					90,
+					6,
+					[
+						"            <DropdownMenuItem onClick={onPin}>"
+					]
+				],
+				[
+					110,
+					6,
+					[
+						"            <DropdownMenuItem onClick={onCopyLink}>"
+					]
+				],
+				[
+					123,
+					4,
+					[
+						"              onClick={onDelete}"
+					]
+				],
+				[
+					138,
+					3,
+					[
+						"export function RecentChats({ selectedChat, onChatDelete }: RecentChatsProps) {",
+						"  const { chats } = useChats();"
+					]
+				],
+				[
+					142,
+					3,
+					[
+						"  const handleCopyLink = async (chatId: string) => {",
+						"    const ok = await copyText(new URL(\"/crm/assistant?chat=\" + chatId, window.location.origin).href).catch(() => false);",
+						"    if (ok) notify.success(\"Link copied\");",
+						"    else notify.error(\"Could not copy\");"
+					]
+				],
+				[
+					147,
+					56,
+					[]
+				],
+				[
+					204,
+					1,
+					[
+						"    <div className=\"space-y-2\" data-chat-list=\"recent\">"
+					]
+				],
+				[
+					212,
+					5,
+					[
+						"            onDelete={onChatDelete ? () => onChatDelete(chat.id) : undefined}",
+						"            onPin={() => pinChat(Number(chat.id))}",
+						"            onCopyLink={() => void handleCopyLink(chat.id)}"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/section-header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/section-header.tsx"
+			],
+			"sha1": "9f4c46bba1497f195dce94f5fcf5c2fede7c6a25"
+		},
+		{
+			"path": "src/components/layouts/ai/components/sidebar-content.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/sidebar-content.tsx"
+			],
+			"sha1": "52311ce08f50781280c7a3e75dce54a0ada87907",
+			"fromSha1": "d469a203e757c1c1b5982412af7be0fb62400bd9",
+			"edits": [
+				[
+					2,
+					1,
+					[]
+				],
+				[
+					4,
+					1,
+					[]
+				],
+				[
+					7,
+					1,
+					[]
+				],
+				[
+					16,
+					4,
+					[
+						"  const selectedChat = searchParams.get(\"chat\");",
+						"  const { onDelete } = useChats();"
+					]
+				],
+				[
+					21,
+					11,
+					[]
+				],
+				[
+					44,
+					4,
+					[
+						"            <PinnedChats selectedChat={selectedChat} />"
+					]
+				],
+				[
+					51,
+					7,
+					[]
+				],
+				[
+					60,
+					2,
+					[
+						"              onChatDelete={onDelete}"
+					]
+				],
+				[
+					63,
+					2,
+					[]
+				],
+				[
+					67,
+					2,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/sidebar-footer.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-38/components/sidebar-footer.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/sidebar-footer.tsx"
+			],
+			"sha1": "93a9af50352098e8e9e03a6eb8be90059386957a"
+		},
+		{
+			"path": "src/components/layouts/ai/components/sidebar-header.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-38/components/sidebar-header.tsx"
+			],
+			"sha1": "e831f876fbce46c4698ce755932e6740dd155551",
+			"fromSha1": "7fde28e2dff49690e18b56fdb97dafc15bd8db17",
+			"edits": [
+				[
+					3,
+					1,
+					[
+						"import { Logo } from '@/components/Logo';"
+					]
+				],
+				[
+					21,
+					14,
+					[
+						"      {/* Brand: the way back to the CRM */}",
+						"      <Link href=\"/crm\" className=\"flex items-center gap-2\">",
+						"        <Logo size={14} />"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/sidebar.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-38/components/sidebar.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/sidebar.tsx"
+			],
+			"sha1": "59a06a7b04a2796513366c64a6ec58b32af6cd0a"
+		},
+		{
+			"path": "src/components/layouts/ai/components/toolbar.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-38/components/toolbar.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/toolbar.tsx"
+			],
+			"sha1": "e0161ca545b6203d5b59bced8e42fe26ed841cac"
+		},
+		{
+			"path": "src/components/layouts/ai/components/user-dropdown-menu.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/user-dropdown-menu.tsx"
+			],
+			"sha1": "d87f1f25830f98105b8af9e0d18c3b241f7f5593",
+			"fromSha1": "8fb203ab1337681717117feb4aad405e7ae87f24",
+			"edits": [
+				[
+					0,
+					0,
+					[
+						"import Link from \"next/link\";"
+					]
+				],
+				[
+					1,
+					3,
+					[
+						"import { Avatar, AvatarFallback, AvatarIndicator, AvatarStatus } from \"@/components/ui/avatar\";",
+						"import { ArrowLeft, Settings, LogOut, Moon, Sun } from \"lucide-react\";"
+					]
+				],
+				[
+					5,
+					0,
+					[
+						"import { BRAND } from \"@/brand\";",
+						"import { initials } from \"@/app/crm/components/chat/chat-transcript\";"
+					]
+				],
+				[
+					11,
+					1,
+					[
+						"  const { resolvedTheme, setTheme } = useTheme();"
+					]
+				],
+				[
+					14,
+					1,
+					[
+						"    setTheme(resolvedTheme === \"dark\" ? \"light\" : \"dark\");"
+					]
+				],
+				[
+					20,
+					1,
+					[
+						"\t\t\t\t<DropdownMenuTrigger className=\"cursor-pointer\" aria-label={BRAND.agent}>"
+					]
+				],
+				[
+					22,
+					2,
+					[
+						"\t\t\t\t\t\t<AvatarFallback>{initials(BRAND.agent)}</AvatarFallback>"
+					]
+				],
+				[
+					33,
+					2,
+					[
+						"\t\t\t\t\t\t\t<AvatarFallback>{initials(BRAND.agent)}</AvatarFallback>"
+					]
+				],
+				[
+					40,
+					2,
+					[
+						"\t\t\t\t\t\t\t<span className=\"text-sm font-semibold text-foreground truncate w-full\">{BRAND.agent}</span>",
+						"\t\t\t\t\t\t\t<span className=\"text-xs text-muted-foreground truncate w-full\">{BRAND.name}</span>"
+					]
+				],
+				[
+					50,
+					2,
+					[
+						"\t\t\t\t\t\t<AvatarFallback>{initials(BRAND.agent)}</AvatarFallback>"
+					]
+				],
+				[
+					56,
+					3,
+					[
+						"\t\t\t\t\t<div className=\"flex flex-col items-start min-w-0\">",
+						"\t\t\t\t\t\t<span className=\"text-sm font-semibold text-foreground truncate w-full\">{BRAND.agent}</span>",
+						"\t\t\t\t\t\t<span className=\"text-xs text-muted-foreground truncate w-full\">{BRAND.name}</span>"
+					]
+				],
+				[
+					64,
+					4,
+					[
+						"\t\t\t\t<DropdownMenuItem asChild>",
+						"\t\t\t\t\t<Link href=\"/crm\">",
+						"\t\t\t\t\t\t<ArrowLeft/>",
+						"\t\t\t\t\t\t<span>Back to the CRM</span>",
+						"\t\t\t\t\t</Link>"
+					]
+				],
+				[
+					70,
+					3,
+					[
+						"\t\t\t\t<DropdownMenuItem asChild>",
+						"\t\t\t\t\t<Link href=\"/crm/settings/assistant\">",
+						"\t\t\t\t\t\t<Settings/>",
+						"\t\t\t\t\t\t<span>Settings</span>",
+						"\t\t\t\t\t</Link>"
+					]
+				],
+				[
+					77,
+					13,
+					[]
+				],
+				[
+					92,
+					2,
+					[
+						"\t\t\t\t\t{resolvedTheme === \"dark\" ? <Sun className=\"size-4\" /> : <Moon className=\"size-4\" />}",
+						"\t\t\t\t\t<span>{resolvedTheme === \"dark\" ? \"Light mode\" : \"Dark mode\"}</span>"
+					]
+				],
+				[
+					99,
+					4,
+					[
+						"\t\t\t\t<form method=\"post\" action=\"/api/logout\">",
+						"\t\t\t\t\t{/* The menu stays open on select, so the form is still there when the browser posts it. */}",
+						"\t\t\t\t\t<DropdownMenuItem asChild onSelect={(e) => e.preventDefault()}>",
+						"\t\t\t\t\t\t<button type=\"submit\" className=\"w-full\">",
+						"\t\t\t\t\t\t\t<LogOut/>",
+						"\t\t\t\t\t\t\t<span>Sign out</span>",
+						"\t\t\t\t\t\t</button>",
+						"\t\t\t\t\t</DropdownMenuItem>",
+						"\t\t\t\t</form>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/ai/components/wrapper.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/components/wrapper.tsx"
+			],
+			"sha1": "1ecb00d2d6d4d376a49864e7b38f78364f179879"
+		},
+		{
+			"path": "src/components/layouts/ai/index.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/ai/index.tsx"
+			],
+			"sha1": "2c7554052c1c44ba173927ad40344a338d0c3ff8",
+			"fromSha1": "b75fa185ab01499ad648a284b487c5c260a87861",
+			"edits": [
+				[
+					5,
+					0,
+					[
+						"import type { ChatThread } from '../../../app/ai/types';"
+					]
+				],
+				[
+					6,
+					1,
+					[
+						"export function DefaultLayout({",
+						"  chats,",
+						"  onDelete,",
+						"  children,",
+						"}: {",
+						"  chats: ChatThread[];",
+						"  onDelete: (chatId: string) => void;",
+						"  children: React.ReactNode;",
+						"}) {"
+					]
+				],
+				[
+					18,
+					1,
+					[
+						"        <ChatsProvider initialChats={chats} onDelete={onDelete}>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/content-header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/content-header.tsx"
+			],
+			"sha1": "1541868b8a8e3532d0d0c70f136efd9646ff1afa"
+		},
+		{
+			"path": "src/components/layouts/crm/components/content.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/content.tsx"
+			],
+			"sha1": "a2344ca889479e15547bd06a145e7e64aba4eec4"
+		},
+		{
+			"path": "src/components/layouts/crm/components/header-brand.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/header-brand.tsx"
+			],
+			"sha1": "5918a4c848b981a741772022a4b3c57b1a9590cc",
+			"fromSha1": "3982866c823f790e588f1d296cdd1642fab3b294",
+			"edits": [
+				[
+					2,
+					2,
+					[
+						"import Link from 'next/link';"
+					]
+				],
+				[
+					5,
+					1,
+					[]
+				],
+				[
+					15,
+					0,
+					[
+						"import { Logo } from '@/components/Logo';",
+						"import { useLayout } from './layout-context';"
+					]
+				],
+				[
+					18,
+					1,
+					[]
+				],
+				[
+					20,
+					1,
+					[
+						"  const { mobileNavOpen, setMobileNavOpen } = useLayout();"
+					]
+				],
+				[
+					22,
+					5,
+					[]
+				],
+				[
+					29,
+					5,
+					[
+						"      <Link href=\"/crm\">",
+						"        <Logo className=\"text-white\" />",
+						"      </Link>"
+					]
+				],
+				[
+					35,
+					1,
+					[
+						"        <Sheet open={mobileNavOpen} onOpenChange={setMobileNavOpen}>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/header.tsx"
+			],
+			"sha1": "879b0fffa6cc46b033b9221d3b4758c165d079a3",
+			"fromSha1": "cd0c77966d88c87c0a188cd9c4ee63ca421456b3",
+			"edits": [
+				[
+					0,
+					1,
+					[]
+				],
+				[
+					2,
+					4,
+					[
+						"import { useLayout } from './layout-context';"
+					]
+				],
+				[
+					8,
+					0,
+					[
+						"  const { headerActions } = useLayout();",
+						""
+					]
+				],
+				[
+					15,
+					8,
+					[
+						"        <div className=\"flex items-center gap-2\">{headerActions}</div>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/layout-context.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/layout-context.tsx"
+			],
+			"sha1": "19bfa31c7c99c4b3d9522096b20e24d3e8278d74",
+			"fromSha1": "7314d58f937d0335cbc83fe1fcc50aa0f277e38b",
+			"edits": [
+				[
+					14,
+					0,
+					[
+						"  mobileNavOpen: boolean;",
+						"  setMobileNavOpen: (open: boolean) => void;",
+						"  headerActions?: ReactNode;"
+					]
+				],
+				[
+					23,
+					0,
+					[
+						"  headerActions?: ReactNode;"
+					]
+				],
+				[
+					28,
+					0,
+					[
+						"  headerActions,"
+					]
+				],
+				[
+					30,
+					0,
+					[
+						"  const [mobileNavOpen, setMobileNavOpen] = useState(false);"
+					]
+				],
+				[
+					75,
+					0,
+					[
+						"        mobileNavOpen,",
+						"        setMobileNavOpen,",
+						"        headerActions,"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/layout.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/layout.tsx"
+			],
+			"sha1": "03eda20388ab562700607b01c7e8f5aabc9915fd",
+			"fromSha1": "92647d969a23d18ea3710a2568f60cf3ae6b0349",
+			"edits": [
+				[
+					17,
+					1,
+					[
+						"      '[--sidebar-width:250px] [--sidebar-width-collapsed:52px] [--sidebar-header-height:54px] [--sidebar-footer-height:0px] [--sidebar-footer-collapsed-height:0px]',"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar-content.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar-content.tsx"
+			],
+			"sha1": "ceccec72a8f3b0c030adb939b5a1b65c9cc4f200",
+			"fromSha1": "f9a123d6a7d079556974e3a4b68ee725bac27cd3",
+			"edits": [
+				[
+					2,
+					1,
+					[]
+				],
+				[
+					4,
+					1,
+					[]
+				],
+				[
+					7,
+					15,
+					[
+						"  return <SidebarDefault />;"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar-default-content.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar-default-content.tsx"
+			],
+			"sha1": "444b4d4d16b7344c4aae8c2185f698e3f9561bad",
+			"fromSha1": "6e4a3e8394bea6c56b03fd0a90ab0748c765cf14",
+			"edits": [
+				[
+					1,
+					1,
+					[]
+				],
+				[
+					10,
+					1,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar-default-header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar-default-header.tsx"
+			],
+			"sha1": "2c6a30f32892c68c1881a26e59f9e59823109d63",
+			"fromSha1": "523fc6d9968c680aaf24e35e29a0e0058823732d",
+			"edits": [
+				[
+					0,
+					15,
+					[
+						"import { PanelRightOpen } from 'lucide-react';"
+					]
+				],
+				[
+					16,
+					9,
+					[
+						"import { NicheMenu } from '@/app/crm/components/shell/niche-menu';"
+					]
+				],
+				[
+					27,
+					28,
+					[]
+				],
+				[
+					57,
+					1,
+					[]
+				],
+				[
+					61,
+					94,
+					[
+						"      <div className=\"flex items-center gap-2 min-w-0\">",
+						"        <NicheMenu />"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar-default-nav.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar-default-nav.tsx"
+			],
+			"sha1": "aa651dbada5ecb33261455896c0a3053b4d742a6",
+			"fromSha1": "e6adc06ebb97716ece0d3b63fbb12886b2298bb6",
+			"edits": [
+				[
+					8,
+					0,
+					[
+						"  AccordionMenuLabel,",
+						"  AccordionMenuSeparator,"
+					]
+				],
+				[
+					26,
+					0,
+					[
+						"import { isActive } from '@/app/crm/lib/nav';"
+					]
+				],
+				[
+					281,
+					2,
+					[
+						"  const matchPath = (path: string) => isActive(path, pathname);"
+					]
+				],
+				[
+					295,
+					11,
+					[
+						"        {filteredNavItems.map((item) =>",
+						"          item.heading ? (",
+						"            sidebarCollapse ? (",
+						"              <AccordionMenuSeparator key={item.id} />",
+						"            ) : (",
+						"              <AccordionMenuLabel key={item.id}>{item.heading}</AccordionMenuLabel>",
+						"            )",
+						"          ) : (",
+						"            <AccordionMenuItem key={item.id} asChild value={item.path || item.id}>",
+						"              <div>",
+						"                {sidebarCollapse ? (",
+						"                  <NavItemCollapsed item={item} />",
+						"                ) : (",
+						"                  <NavItem item={item} />",
+						"                )}",
+						"              </div>",
+						"            </AccordionMenuItem>",
+						"          ),",
+						"        )}"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar-default.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar-default.tsx"
+			],
+			"sha1": "4f58c6a02d39a5b9579e356382ff2b5e6b3b49eb",
+			"fromSha1": "1a27508c901f3a199f038ee50bab7c157c3866f9",
+			"edits": [
+				[
+					1,
+					1,
+					[]
+				],
+				[
+					9,
+					1,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/components/sidebar.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/components/sidebar.tsx"
+			],
+			"sha1": "5e45328554ba738033557a027bf4c1099f7051c9",
+			"fromSha1": "25aae993889b72b3f8c9ff4a66a3505635b5d344",
+			"edits": [
+				[
+					12,
+					0,
+					[
+						"        'max-lg:hidden',"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/layouts/crm/index.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/layouts/crm/index.tsx"
+			],
+			"sha1": "19759641f5116e9564e1c615a104b235c7c07c14"
+		},
+		{
+			"path": "src/components/ui/accordion-menu.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/accordion-menu.tsx"
+			],
+			"sha1": "892d2075c78a1badea2db647e57a69a34830d016"
+		},
+		{
+			"path": "src/components/ui/accordion.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/accordion.tsx"
+			],
+			"sha1": "626e5ec5f61d649377060cd5ea3ae98b7ca60720"
+		},
+		{
+			"path": "src/components/ui/alert-dialog.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/alert-dialog.tsx"
+			],
+			"sha1": "1394dcd80a3319eff212e13b8c066d0236e4a845"
+		},
+		{
+			"path": "src/components/ui/alert.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/alert.tsx"
+			],
+			"sha1": "3dfd323507cd263545ddb33ccb3b722488024baa"
+		},
+		{
+			"path": "src/components/ui/aspect-ratio.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/aspect-ratio.tsx"
+			],
+			"sha1": "99fb142e1b6f829670099975ae1f984336f7b157"
+		},
+		{
+			"path": "src/components/ui/avatar-group.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/avatar-group.tsx"
+			],
+			"sha1": "8b94450ebea67a50ea652281cf20a6e3f4b0782f"
+		},
+		{
+			"path": "src/components/ui/avatar.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/avatar.tsx"
+			],
+			"sha1": "c4b41aad831e2ae2f571f8b7246af88ad58bcdcb"
+		},
+		{
+			"path": "src/components/ui/badge.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/badge.tsx"
+			],
+			"sha1": "97814fdd9b5e21cb80f71a844a77fe4d18c1bc7e"
+		},
+		{
+			"path": "src/components/ui/breadcrumb.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/breadcrumb.tsx"
+			],
+			"sha1": "daa5d44202b0357ccb701829d13aca4bc0ae3609"
+		},
+		{
+			"path": "src/components/ui/button.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/button.tsx"
+			],
+			"sha1": "a016335df0a9f982e38eaaa70767bad9a4da776d"
+		},
+		{
+			"path": "src/components/ui/calendar.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/calendar.tsx"
+			],
+			"sha1": "26559cb8b8bdad59a00018a5158424474efb3757"
+		},
+		{
+			"path": "src/components/ui/card.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/card.tsx"
+			],
+			"sha1": "eca98511c873689e8b0185be7f33dc2fdc6a8e1d"
+		},
+		{
+			"path": "src/components/ui/carousel.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/carousel.tsx"
+			],
+			"sha1": "4b2eb7f693c95881d3f77f2ff848b0749b82e3dd"
+		},
+		{
+			"path": "src/components/ui/chart.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/chart.tsx"
+			],
+			"sha1": "a3fc79dc3586d587b07b63d9565de9cb2acfcb4f"
+		},
+		{
+			"path": "src/components/ui/checkbox.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/checkbox.tsx"
+			],
+			"sha1": "6588c71849cd105bd8acea5e943e29d7c402d580"
+		},
+		{
+			"path": "src/components/ui/code.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/code.tsx"
+			],
+			"sha1": "f87364737e6325fc387ff119fbd59e0a9dc9af66"
+		},
+		{
+			"path": "src/components/ui/collapsible.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/collapsible.tsx"
+			],
+			"sha1": "4df8d6808c5cb28cf5abcd8867e8415d4a659b5f"
+		},
+		{
+			"path": "src/components/ui/command.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/command.tsx"
+			],
+			"sha1": "acae3ceb6f49f16e8679926f8a2add90cb695b0a"
+		},
+		{
+			"path": "src/components/ui/context-menu.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/context-menu.tsx"
+			],
+			"sha1": "1f9fc647df880b2de726e347f172a788f4d1b6e3"
+		},
+		{
+			"path": "src/components/ui/counting-number.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/counting-number.tsx"
+			],
+			"sha1": "17c0641198f68839af260d568adcdb57de6331bc"
+		},
+		{
+			"path": "src/components/ui/data-grid-column-filter.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-column-filter.tsx"
+			],
+			"sha1": "e27bbce7dd9ee58b99a1dc345f3a049b950b0e8f"
+		},
+		{
+			"path": "src/components/ui/data-grid-column-header.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-column-header.tsx"
+			],
+			"sha1": "615827b38450f83d55a9b0a418c237306ff5d24f"
+		},
+		{
+			"path": "src/components/ui/data-grid-column-visibility.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-column-visibility.tsx"
+			],
+			"sha1": "3d3cb0abdd4923e8219333258abfbe9d21b9e371",
+			"fromSha1": "5465547e2d21199389830ee418e312051e16c30b",
+			"edits": [
+				[
+					13,
+					0,
+					[
+						"  footer,"
+					]
+				],
+				[
+					16,
+					0,
+					[
+						"  footer?: ReactNode;"
+					]
+				],
+				[
+					20,
+					1,
+					[
+						"      <DropdownMenuContent",
+						"        align=\"end\"",
+						"        className=\"min-w-[150px] max-h-(--radix-dropdown-menu-content-available-height) overflow-y-auto\"",
+						"      >"
+					]
+				],
+				[
+					43,
+					0,
+					[
+						"        {footer}"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/ui/data-grid-pagination.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-pagination.tsx"
+			],
+			"sha1": "000d33a0c1e82db77805c67d14b97c7db34749c4"
+		},
+		{
+			"path": "src/components/ui/data-grid-table-dnd-rows.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-table-dnd-rows.tsx"
+			],
+			"sha1": "845a4456b420d12cbd7690b8be745844ff350770"
+		},
+		{
+			"path": "src/components/ui/data-grid-table-dnd.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-table-dnd.tsx"
+			],
+			"sha1": "9ffc09b51f90f7541946631067c4207525dd0053"
+		},
+		{
+			"path": "src/components/ui/data-grid-table.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid-table.tsx"
+			],
+			"sha1": "5ed14b75137faa4cf94d6f29ff2ea8785155050c"
+		},
+		{
+			"path": "src/components/ui/data-grid.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/data-grid.tsx"
+			],
+			"sha1": "aca2125ae610c6c8755e8dbb53b96ba685a1fb38"
+		},
+		{
+			"path": "src/components/ui/datefield.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/datefield.tsx"
+			],
+			"sha1": "5a5f5959d81b4660472ac70f2aa5879b422bede7"
+		},
+		{
+			"path": "src/components/ui/dialog.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/dialog.tsx"
+			],
+			"sha1": "50fea605091661bedc5a68f4cadfd1e7e1f831ec"
+		},
+		{
+			"path": "src/components/ui/drawer.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/drawer.tsx"
+			],
+			"sha1": "912f32a627cb3cb029e9b5de0aebcb24086ec9aa"
+		},
+		{
+			"path": "src/components/ui/dropdown-menu.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/dropdown-menu.tsx"
+			],
+			"sha1": "68366c74fcf5d260a706cef66342a713a32cda29"
+		},
+		{
+			"path": "src/components/ui/form.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/form.tsx"
+			],
+			"sha1": "29074fdca936d588a2b7007ed3131721b6643e3b"
+		},
+		{
+			"path": "src/components/ui/github-button.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/github-button.tsx"
+			],
+			"sha1": "b83e42ecbe8c14446864053e63165197e6162c36"
+		},
+		{
+			"path": "src/components/ui/gradient-background.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/gradient-background.tsx"
+			],
+			"sha1": "3a7d76f2739d49995403848f73e3913b803e4b01"
+		},
+		{
+			"path": "src/components/ui/grid-background.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/grid-background.tsx"
+			],
+			"sha1": "8d926b990a689160e215c6e8c34f12c92c91cb8c"
+		},
+		{
+			"path": "src/components/ui/hover-background.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/hover-background.tsx"
+			],
+			"sha1": "0fe1d27e8ac2f940648738b5f1ce339a29c0502a"
+		},
+		{
+			"path": "src/components/ui/hover-card.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/hover-card.tsx"
+			],
+			"sha1": "16bbca32971594431ecab509da4fd2cd10057816"
+		},
+		{
+			"path": "src/components/ui/input-otp.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/input-otp.tsx"
+			],
+			"sha1": "59af611044806298f6e8e6a151e5b15d667eddd0"
+		},
+		{
+			"path": "src/components/ui/input.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/input.tsx"
+			],
+			"sha1": "ae54c72d6df468526e60eb815445a1ff1c352baf"
+		},
+		{
+			"path": "src/components/ui/kanban.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/kanban.tsx"
+			],
+			"sha1": "451dac5b57ea552e84752246545fdcc150aa0e5e",
+			"fromSha1": "9883f88a064bb2583c8f0cc1106b0e70c763620d",
+			"edits": [
+				[
+					14,
+					1,
+					[
+						"  MouseSensor,",
+						"  TouchSensor,"
+					]
+				],
+				[
+					116,
+					0,
+					[
+						"  // dnd-kit's own aria-describedby id comes from a module counter, which differs between server and browser.",
+						"  const dndId = React.useId();"
+					]
+				],
+				[
+					117,
+					0,
+					[
+						"  // Mouse and touch apart: a finger rests on an item for a moment before it lifts, so a swipe still scrolls the page",
+						"  // and the board (a pointer sensor lost every touch drag to the browser's scroll)."
+					]
+				],
+				[
+					118,
+					1,
+					[
+						"    useSensor(MouseSensor, {"
+					]
+				],
+				[
+					123,
+					0,
+					[
+						"    useSensor(TouchSensor, {",
+						"      activationConstraint: {",
+						"        delay: 250,",
+						"        tolerance: 5,",
+						"      },",
+						"    }),"
+					]
+				],
+				[
+					313,
+					0,
+					[
+						"        id={dndId}"
+					]
+				],
+				[
+					317,
+					0,
+					[
+						"        // Escape ends a drag too; without this every item kept the grabbing cursor.",
+						"        onDragCancel={() => setActiveId(null)}"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/components/ui/kbd.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/kbd.tsx"
+			],
+			"sha1": "16467f2e4758153f97b4ccd232ac1b6faab37463"
+		},
+		{
+			"path": "src/components/ui/label.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/label.tsx"
+			],
+			"sha1": "06aab582c7e0c6049ad2558b7fe1a493ed23ceea"
+		},
+		{
+			"path": "src/components/ui/marquee.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/marquee.tsx"
+			],
+			"sha1": "ed3678226af0c08de9078e308a1381e5a00691f7"
+		},
+		{
+			"path": "src/components/ui/menubar.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/menubar.tsx"
+			],
+			"sha1": "770ae106bc82e91a116989abaf4495a6fd424489"
+		},
+		{
+			"path": "src/components/ui/navigation-menu.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/navigation-menu.tsx"
+			],
+			"sha1": "1ec411920ebed23b1c8489d70657fb33d30d14bf"
+		},
+		{
+			"path": "src/components/ui/pagination.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/pagination.tsx"
+			],
+			"sha1": "5b1f46fae1a1be2d86b6e53181fd764a8b120443"
+		},
+		{
+			"path": "src/components/ui/popover.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/popover.tsx"
+			],
+			"sha1": "5b89570fbcb81b43be71bf28a327460dd61c097e"
+		},
+		{
+			"path": "src/components/ui/progress.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/progress.tsx"
+			],
+			"sha1": "a577ea055803b94b10091c75cca4c3cdff02f2ce"
+		},
+		{
+			"path": "src/components/ui/radio-group.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/radio-group.tsx"
+			],
+			"sha1": "c0dfca26485b5bae9e7bc7483495d07d4fbb1ba0"
+		},
+		{
+			"path": "src/components/ui/rating.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/rating.tsx"
+			],
+			"sha1": "c75fe3ce1a112f0316a2deb0453c59143e8748d3"
+		},
+		{
+			"path": "src/components/ui/resizable.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/resizable.tsx"
+			],
+			"sha1": "ed947a11306b10566ce8de5a95cb5e25e2661970"
+		},
+		{
+			"path": "src/components/ui/scroll-area.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/scroll-area.tsx"
+			],
+			"sha1": "b45e3a3d0b75ebda132488e8286c0209c46c89f6"
+		},
+		{
+			"path": "src/components/ui/scrollspy.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/scrollspy.tsx"
+			],
+			"sha1": "bf0904d6a83d7a9ddf2794a021958d7d8645a9fa"
+		},
+		{
+			"path": "src/components/ui/select.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/select.tsx"
+			],
+			"sha1": "07d38a769fd884329c1e359b279196af7609c1b4"
+		},
+		{
+			"path": "src/components/ui/separator.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/separator.tsx"
+			],
+			"sha1": "b4e0d3a794d0b16bba7a23913f751cd2f776d6ca"
+		},
+		{
+			"path": "src/components/ui/sheet.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/sheet.tsx"
+			],
+			"sha1": "ba5115bbd68a24f780cff6099d0d5fbd68836032"
+		},
+		{
+			"path": "src/components/ui/shimmering-text.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/ui/shimmering-text.tsx",
+				"metronic-tailwind-react-demos/typescript/nextjs/components/ui/shimmering-text.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/shimmering-text.tsx"
+			],
+			"sha1": "936c490f3a1126cb62bc17701b19ef6b89a6b5f8"
+		},
+		{
+			"path": "src/components/ui/skeleton-with-pattern.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/skeleton-with-pattern.tsx"
+			],
+			"sha1": "8e78515b466883277c27246adeeb43dbb772ebda"
+		},
+		{
+			"path": "src/components/ui/skeleton.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/skeleton.tsx"
+			],
+			"sha1": "b2447aa323b8ef8c441ac75fede4d7dbd5ebd52d"
+		},
+		{
+			"path": "src/components/ui/slider.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/slider.tsx"
+			],
+			"sha1": "feee0a64aaaf0b7e5c860ceede57ed11890609a8"
+		},
+		{
+			"path": "src/components/ui/sliding-number.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/sliding-number.tsx"
+			],
+			"sha1": "ac07f78823ee2eefa511710d3322d0c8f134d3c8"
+		},
+		{
+			"path": "src/components/ui/sonner.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/sonner.tsx"
+			],
+			"sha1": "a198863c0d22ad0c7d79c874c85dbbc5d86f5ecf"
+		},
+		{
+			"path": "src/components/ui/sortable.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/sortable.tsx"
+			],
+			"sha1": "801a5b49f73c82a3913e9dfdacaa6dc04c2732dc"
+		},
+		{
+			"path": "src/components/ui/stepper.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/stepper.tsx"
+			],
+			"sha1": "955f4c144cfcdf1de8cb581e83e5041bb58b465f"
+		},
+		{
+			"path": "src/components/ui/svg-text.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/svg-text.tsx"
+			],
+			"sha1": "f0320ee9284bf5e5c0833ad3254fbbb1872d03b9"
+		},
+		{
+			"path": "src/components/ui/switch.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/switch.tsx"
+			],
+			"sha1": "23056b26fdba7120d070d6dcf3a3e244b4f32ca7"
+		},
+		{
+			"path": "src/components/ui/table.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/table.tsx"
+			],
+			"sha1": "14f07435f71e10b4018c7e492f6583d2216b793b"
+		},
+		{
+			"path": "src/components/ui/tabs.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/tabs.tsx"
+			],
+			"sha1": "0eb71844c2f5ff6b5e12c4158358d2a81f9a3d97"
+		},
+		{
+			"path": "src/components/ui/text-reveal.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/text-reveal.tsx"
+			],
+			"sha1": "fa4427cb4b54403f43fa853a40535516c42dc760"
+		},
+		{
+			"path": "src/components/ui/textarea.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/textarea.tsx"
+			],
+			"sha1": "90fd8b2d78f895fae899df142e164b9353ed3068"
+		},
+		{
+			"path": "src/components/ui/toggle-group.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/toggle-group.tsx"
+			],
+			"sha1": "f97dac72aa5625f8ffa2785a3c758e594bd9a275"
+		},
+		{
+			"path": "src/components/ui/toggle.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/toggle.tsx"
+			],
+			"sha1": "8f63239f5b0c32d4b129c26b41636ce6048017f9"
+		},
+		{
+			"path": "src/components/ui/tooltip.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/tooltip.tsx"
+			],
+			"sha1": "3e294cd8d59e597a8cfe44f42742340646a2df3a"
+		},
+		{
+			"path": "src/components/ui/tree.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/tree.tsx"
+			],
+			"sha1": "4e1c3f30155bc55179bab0c440e122d4b33f3950"
+		},
+		{
+			"path": "src/components/ui/typing-text.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/typing-text.tsx"
+			],
+			"sha1": "d0b67b82c9967f60dfa95bd6762526efbd219385"
+		},
+		{
+			"path": "src/components/ui/video-text.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/video-text.tsx"
+			],
+			"sha1": "2fe0423419dcbe09b89eba7ba3cab5479fed8af2"
+		},
+		{
+			"path": "src/components/ui/word-rotate.tsx",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/components/ui/word-rotate.tsx"
+			],
+			"sha1": "d2c83bd099f424d76df991ad53f6c571cc7a25b2"
+		},
+		{
+			"path": "src/hooks/use-body-class.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-body-class.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-body-class.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-body-class.ts"
+			],
+			"sha1": "c967fabd301136aec5123c5b889cf18ecc8530ae"
+		},
+		{
+			"path": "src/hooks/use-copy-to-clipboard.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-copy-to-clipboard.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-copy-to-clipboard.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-copy-to-clipboard.ts"
+			],
+			"sha1": "41da176930a342b3f2f744e8d4055b682cdae283"
+		},
+		{
+			"path": "src/hooks/use-file-upload.ts",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-file-upload.ts"
+			],
+			"sha1": "9ff914c37b26f76c40bffeb4d6bc5518be01b131"
+		},
+		{
+			"path": "src/hooks/use-mobile.ts",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-mobile.ts"
+			],
+			"sha1": "e6fdfb8de51c25d45c2334f11185067651bda78a"
+		},
+		{
+			"path": "src/hooks/use-mobile.tsx",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-mobile.tsx",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-mobile.tsx"
+			],
+			"sha1": "18a7db274806487b58d7845db5073e5360e5fbc8"
+		},
+		{
+			"path": "src/hooks/use-mounted.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-mounted.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-mounted.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-mounted.ts"
+			],
+			"sha1": "e6f978ab670b130059258c90aab9c55eddd1bf15"
+		},
+		{
+			"path": "src/hooks/use-scroll-position.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-scroll-position.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-scroll-position.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-scroll-position.ts"
+			],
+			"sha1": "e3984e4582fe78d5bb46cf09caafa6eda7cf29a3"
+		},
+		{
+			"path": "src/hooks/use-slider-input.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-slider-input.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/hooks/use-slider-input.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-slider-input.ts"
+			],
+			"sha1": "2cb4d6d3bd41c97bac631bcf0224a92474a7046f"
+		},
+		{
+			"path": "src/hooks/use-viewport.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/hooks/use-viewport.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/hooks/use-viewport.ts"
+			],
+			"sha1": "e9f5cd3410ed365e289128ae7a625692438e2f8e"
+		},
+		{
+			"path": "src/lib/helpers.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/lib/helpers.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/lib/helpers.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/lib/helpers.ts"
+			],
+			"sha1": "679a0fb8438c0f7ccce348a125de8131dd9e770d"
+		},
+		{
+			"path": "src/lib/utils.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/lib/utils.ts",
+				"metronic-tailwind-react-demos/typescript/nextjs/lib/utils.ts",
+				"metronic-tailwind-react-concepts/typescript/nextjs/lib/utils.ts"
+			],
+			"sha1": "4df1cceb0af4dbb6166bce0924149dd6671d0068"
+		},
+		{
+			"path": "src/partials/dialogs/search/index.ts",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/components/layouts/layout-1/shared/dialogs/search/index.ts"
+			],
+			"sha1": "a50c2703b717afcd1467d64335dcb0e6dae3db4a",
+			"fromSha1": "e4ce83b96533baff822ad4883aaca7692c8a293c",
+			"edits": [
+				[
+					0,
+					5,
+					[]
+				],
+				[
+					6,
+					1,
+					[
+						"export * from './search-results';"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/partials/dialogs/search/search-dialog.tsx",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/app/components/partials/dialogs/search/search-dialog.tsx"
+			],
+			"sha1": "b3e939d7509b9cd8227e6f91ae7c036aa126071f",
+			"fromSha1": "c6a513bce83d0767ad140aaa2d131eb925c484a3",
+			"edits": [
+				[
+					2,
+					2,
+					[
+						"import { useEffect, useMemo, useRef, useState } from 'react';",
+						"import { usePathname } from 'next/navigation';",
+						"import { Search } from 'lucide-react';",
+						"import { createLatest } from '@/app/crm/lib/latest';",
+						"import { jsonFetch } from '@/app/crm/lib/api';",
+						"import { groupHits, type Hit } from '@/app/crm/lib/search';"
+					]
+				],
+				[
+					5,
+					14,
+					[]
+				],
+				[
+					25,
+					1,
+					[]
+				],
+				[
+					29,
+					14,
+					[
+						"import { SearchEmpty, SearchNoResults, SearchResults } from './';"
+					]
+				],
+				[
+					44,
+					1,
+					[
+						"export function SearchDialog({",
+						"  open,",
+						"  onOpenChange,",
+						"}: {",
+						"  open: boolean;",
+						"  onOpenChange: (open: boolean) => void;",
+						"}) {"
+					]
+				],
+				[
+					46,
+					0,
+					[
+						"  // null: nothing asked yet; a failed call keeps the previous results.",
+						"  const [hits, setHits] = useState<Hit[] | null>(null);",
+						"  const latest = useRef(createLatest());",
+						"  const body = useRef<HTMLDivElement>(null);",
+						"  const pathname = usePathname();"
+					]
+				],
+				[
+					47,
+					5,
+					[
+						"  const close = () => {",
+						"    onOpenChange(false);",
+						"    setSearchInput('');",
+						"    setHits(null);",
+						"    latest.current.next();",
+						"  };"
+					]
+				],
+				[
+					53,
+					16,
+					[
+						"  // A route change closes the dialog and clears the text.",
+						"  const first = useRef(true);",
+						"  useEffect(() => {",
+						"    if (first.current) {",
+						"      first.current = false;",
+						"      return;",
+						"    }",
+						"    close();",
+						"    // eslint-disable-next-line react-hooks/exhaustive-deps",
+						"  }, [pathname]);"
+					]
+				],
+				[
+					70,
+					23,
+					[
+						"  useEffect(() => {",
+						"    const q = searchInput.trim();",
+						"    const ticket = latest.current.next();",
+						"    if (!q) {",
+						"      setHits(null);",
+						"      return;",
+						"    }",
+						"    const timer = setTimeout(async () => {",
+						"      const res = await jsonFetch<Hit[]>(`/api/crm/search?q=${encodeURIComponent(q)}`);",
+						"      if (!latest.current.isLatest(ticket) || !res.ok || !res.data) return;",
+						"      setHits(res.data);",
+						"    }, 150);",
+						"    return () => clearTimeout(timer);",
+						"  }, [searchInput]);"
+					]
+				],
+				[
+					94,
+					3,
+					[
+						"  const groups = useMemo(() => groupHits(hits ?? []), [hits]);"
+					]
+				],
+				[
+					98,
+					145,
+					[]
+				],
+				[
+					244,
+					2,
+					[
+						"    <Dialog",
+						"      open={open}",
+						"      onOpenChange={(next) => {",
+						"        if (next) onOpenChange(true);",
+						"        else close();",
+						"      }}",
+						"    >"
+					]
+				],
+				[
+					258,
+					1,
+					[
+						"              onKeyDown={(e) => {",
+						"                if (e.key !== 'ArrowDown') return;",
+						"                const item = body.current?.querySelector<HTMLElement>('[data-slot=accordion-menu-item]');",
+						"                if (!item) return;",
+						"                e.preventDefault();",
+						"                item.focus();",
+						"              }}",
+						"              placeholder=\"Search leads, contacts, accounts, deals\"",
+						"              autoComplete=\"off\""
+					]
+				],
+				[
+					263,
+					46,
+					[
+						"          <ScrollArea className=\"h-[480px]\">",
+						"            <div ref={body}>",
+						"              {hits === null ? ("
+					]
+				],
+				[
+					310,
+					2,
+					[
+						"              ) : groups.length ? (",
+						"                <SearchResults groups={groups} onPick={close} />",
+						"              ) : ("
+					]
+				],
+				[
+					313,
+					3,
+					[
+						"              )}",
+						"            </div>",
+						"          </ScrollArea>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/partials/dialogs/search/search-empty.tsx",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/app/components/partials/dialogs/search/search-empty.tsx"
+			],
+			"sha1": "43e03373df17f45949f5a91bd005c9ff71286951",
+			"fromSha1": "d902e33f43504dcd8644cf5f2e2ab4f2eef8c174",
+			"edits": [
+				[
+					3,
+					1,
+					[]
+				],
+				[
+					22,
+					1,
+					[
+						"          Search the CRM"
+					]
+				],
+				[
+					25,
+					2,
+					[
+						"          Leads, contacts, accounts, deals and more"
+					]
+				],
+				[
+					29,
+					3,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/partials/dialogs/search/search-no-results.tsx",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/app/components/partials/dialogs/search/search-no-results.tsx"
+			],
+			"sha1": "3dce77b50206109030a1bbcda872675723ab5377",
+			"fromSha1": "68ac01dec6fccca5c064ee222292977a21c346ee",
+			"edits": [
+				[
+					3,
+					1,
+					[]
+				],
+				[
+					22,
+					1,
+					[
+						"          No matches"
+					]
+				],
+				[
+					28,
+					3,
+					[]
+				]
+			]
+		},
+		{
+			"path": "src/partials/topbar/chat-sheet.tsx",
+			"from": [
+				"metronic-tailwind-react-demos/typescript/nextjs/app/components/partials/topbar/chat-sheet.tsx"
+			],
+			"sha1": "5aa9761e54c45f81817e765b248057aafd403989",
+			"fromSha1": "faaca801ef794628fe425eb6f678cc7360647d3f",
+			"edits": [
+				[
+					2,
+					1,
+					[
+						"import { ReactNode, Ref } from 'react';"
+					]
+				],
+				[
+					4,
+					18,
+					[
+						"import { Bot, Maximize2, SquarePen } from 'lucide-react';"
+					]
+				],
+				[
+					24,
+					11,
+					[]
+				],
+				[
+					43,
+					1,
+					[]
+				],
+				[
+					45,
+					60,
+					[
+						"export function ChatSheet({",
+						"  trigger,",
+						"  open,",
+						"  onOpenChange,",
+						"  agent,",
+						"  provider,",
+						"  canReset,",
+						"  onReset,",
+						"  fullHref,",
+						"  bodyRef,",
+						"  children,",
+						"  footer,",
+						"}: {",
+						"  trigger: ReactNode;",
+						"  open: boolean;",
+						"  onOpenChange: (open: boolean) => void;",
+						"  agent: string;",
+						"  provider: ReactNode;",
+						"  canReset: boolean;",
+						"  onReset: () => void;",
+						"  fullHref: string;",
+						"  bodyRef?: Ref<HTMLDivElement>;",
+						"  children: ReactNode;",
+						"  footer: ReactNode;",
+						"}) {"
+					]
+				],
+				[
+					106,
+					1,
+					[
+						"    <Sheet open={open} onOpenChange={onOpenChange}>"
+					]
+				],
+				[
+					108,
+					2,
+					[
+						"      <SheetContent",
+						"        aria-describedby={undefined}",
+						"        className=\"p-0 gap-0 sm:w-[450px] sm:max-w-none inset-5 start-auto h-auto rounded-lg p-0 sm:max-w-none max-sm:inset-0 max-sm:w-full max-sm:rounded-none [&_[data-slot=sheet-close]]:top-4.5 [&_[data-slot=sheet-close]]:end-5\"",
+						"      >",
+						"        <SheetHeader className=\"text-start\">"
+					]
+				],
+				[
+					115,
+					7,
+					[
+						"              <div className=\"flex items-center gap-2 min-w-0\">",
+						"                <div className=\"w-11 h-11 shrink-0 rounded-full bg-accent/60 border border-border flex items-center justify-center\">",
+						"                  <Bot className=\"size-5 text-primary\" />"
+					]
+				],
+				[
+					123,
+					9,
+					[
+						"                <div className=\"min-w-0\">",
+						"                  <span className=\"text-sm font-semibold text-mono\">",
+						"                    {agent}"
+					]
+				],
+				[
+					133,
+					0,
+					[
+						"                  {provider && (",
+						"                    <div className=\"text-xs text-muted-foreground\">",
+						"                      {provider}",
+						"                    </div>",
+						"                  )}"
+					]
+				],
+				[
+					136,
+					138,
+					[
+						"                <Button",
+						"                  variant=\"ghost\"",
+						"                  mode=\"icon\"",
+						"                  size=\"sm\"",
+						"                  disabled={!canReset}",
+						"                  onClick={onReset}",
+						"                  aria-label=\"New chat\"",
+						"                  title=\"New chat\"",
+						"                >",
+						"                  <SquarePen className=\"size-4!\" />",
+						"                </Button>",
+						"                <Button variant=\"ghost\" mode=\"icon\" size=\"sm\" asChild>"
+					]
+				],
+				[
+					275,
+					2,
+					[
+						"                    href={fullHref}",
+						"                    onClick={() => onOpenChange(false)}",
+						"                    aria-label=\"Open in full\"",
+						"                    title=\"Open in full\""
+					]
+				],
+				[
+					278,
+					1,
+					[
+						"                    <Maximize2 className=\"size-4!\" />"
+					]
+				],
+				[
+					280,
+					11,
+					[]
+				],
+				[
+					292,
+					3,
+					[]
+				],
+				[
+					298,
+					23,
+					[
+						"        </SheetHeader>",
+						"        <SheetBody ref={bodyRef} className=\"overflow-y-auto grow space-y-3.5\">",
+						"          {children}",
+						"        </SheetBody>",
+						"        <SheetFooter className=\"block p-0 sm:space-x-0\">{footer}</SheetFooter>"
+					]
+				]
+			]
+		},
+		{
+			"path": "src/styles/config.metronic.css",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/styles/config.metronic.css"
+			],
+			"sha1": "2a329949b9ad542dcb3ed2ccaa20689e8c2be49e"
+		},
+		{
+			"path": "src/styles/demos/demo1.css",
+			"from": [
+				"metronic-tailwind-react-starter-kit/typescript/nextjs/styles/demos/demo1.css",
+				"metronic-tailwind-react-demos/typescript/nextjs/css/demos/demo1.css",
+				"metronic-tailwind-react-concepts/typescript/nextjs/styles/demos/demo1.css"
+			],
+			"sha1": "dbf70e53a0c3a4b9b5ffbca4d38d068d186b1e25"
+		},
+		{
+			"path": "src/styles/globals.css",
+			"from": [
+				"metronic-tailwind-react-concepts/typescript/nextjs/styles/globals.css"
+			],
+			"sha1": "b85e0b4e3dd51b20eeada25804d41bb0bf1b3e6c",
+			"fromSha1": "a750f30a46b7ed71f36e3d08662683856a590437",
+			"edits": [
+				[
+					1,
+					1,
+					[
+						"@import 'tailwindcss' source('..');",
+						"/* Metronic's files are gitignored (pnpm metronic puts them in place). Tailwind skips gitignored files, even in a",
+						"   folder named here, unless the pattern names the files. */",
+						"@source '../components/ui/**/*.{ts,tsx}';",
+						"@source '../components/layouts/**/*.{ts,tsx}';",
+						"@source '../partials/**/*.{ts,tsx}';",
+						"@source '../app/ai/**/*.{ts,tsx}';",
+						"@source '../app/(auth)/layouts/**/*.{ts,tsx}';",
+						"@source '../hooks/**/*.{ts,tsx}';"
+					]
+				],
+				[
+					37,
+					0,
+					[
+						"  --mono: var(--color-zinc-950);",
+						"  --mono-foreground: var(--color-white);",
+						"  --s1: var(--color-blue-500);",
+						"  --s2: var(--color-orange-500);",
+						"  --s3: var(--color-emerald-500);",
+						"  --s4: var(--color-amber-500);",
+						"  --s5: var(--color-pink-400);",
+						"  --s6: var(--color-green-700);",
+						"  --s7: var(--color-violet-600);",
+						"  --s8: var(--color-zinc-400);",
+						"  --good: var(--color-green-600);",
+						"  --bad: var(--color-red-600);"
+					]
+				],
+				[
+					64,
+					0,
+					[
+						"  --mono: var(--color-zinc-50);",
+						"  --mono-foreground: var(--color-zinc-950);",
+						"  --s1: var(--color-blue-400);",
+						"  --s2: var(--color-orange-500);",
+						"  --s3: var(--color-emerald-500);",
+						"  --s4: var(--color-amber-500);",
+						"  --s5: var(--color-pink-500);",
+						"  --s6: var(--color-green-600);",
+						"  --s7: var(--color-violet-400);",
+						"  --s8: var(--color-zinc-600);",
+						"  --good: var(--color-green-500);",
+						"  --bad: var(--color-red-500);"
+					]
+				],
+				[
+					115,
+					0,
+					[
+						"  --color-mono: var(--mono);",
+						"  --color-mono-foreground: var(--mono-foreground);"
+					]
+				]
+			]
+		}
+	]
+}

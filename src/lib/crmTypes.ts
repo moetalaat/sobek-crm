@@ -52,6 +52,10 @@ export type Labels = Record<number, { name: string; module: ModuleKey }>;
 /** An offering attachment: an uploaded file (served at /api/crm/files/<id>) or a link (a demo site, a report URL). */
 export type CrmFile = { id: number; recordId: number; kind: "file" | "link"; name: string; url: string | null; mime: string | null; size: number | null; createdAt: number };
 export type Offering = { recordId: number; module: ModuleKey; name: string; offer: string | null; details: string | null; files: CrmFile[] };
+/** How far a message sent on WhatsApp from the CRM got. unconfirmed: WhatsApp did not answer in time, so it may or may
+ *  not have gone. status is the least advanced of its parts (the text and each file). */
+export type WaStatusLine = "unconfirmed" | "pending" | "sent" | "delivered" | "read" | "error";
+export type WaLine = { to: string; status: WaStatusLine; at: number; updatedAt: number; parts: number; error: string | null; replied: boolean };
 export type RecordDetail = {
 	record: CrmRecord;
 	files: CrmFile[];
@@ -63,6 +67,8 @@ export type RecordDetail = {
 	labels: Labels;
 	prev: number | null;
 	next: number | null;
+	/** for a message sent on WhatsApp from the CRM */
+	whatsapp?: WaLine | null;
 };
 
 /** The status a lead can only reach once it has an offering. */
