@@ -42,23 +42,28 @@
 - Per-lead analysis against the local rivals: Maps rank, reviews, a site audit and Google positions, plus a client report.
 - Decision makers with LinkedIn profiles, from Outscraper or a LinkedIn search.
 - Offerings: every site, report or audit made for a lead, with answer and approval rates by type and niche.
+- WhatsApp: link a number, then send a drafted message from its page with photos, videos and documents from the lead or a shared library. Delivery and read receipts show on the message, and replies come back as notes on the lead.
 - An MCP endpoint, so an MCP client can do the research and draft messages for you to review: sign-in (OAuth) for hosted apps, a token URL for apps on your computer.
-- A built-in assistant with exactly the same tools and instructions, for trying it without another app: a floating chat on every page (it knows which record you have open) and a full Assistant page. Eight providers are supported; their keys are listed in `.env.example`.
+- A built-in assistant with exactly the same tools and instructions, for trying it without another app: a chat sheet on every page, opened from the header's Chat button (it knows which record you have open) and a full Assistant page. Eight providers are supported; their keys are listed in `.env.example`.
 - Settings: your sender profile, the prospecting playbook and the pitch rules (all editable), setup steps per app, connected apps, assistant provider and model.
 
 ## Requirements
 
 - Node.js 22.5 or newer (uses the built-in `node:sqlite`) and pnpm.
-- Google Chrome, for the browser worker.
+- Google Chrome and a scraping proxy, for the browser worker.
+- Metronic 9.5 from Keenthemes (its React download), for the screens. Its files aren't in this repository; see Setup.
 - Optional: an Outscraper API key, a Google PageSpeed Insights API key.
 
 ## Setup
 
 ```sh
 pnpm install
+pnpm metronic /path/to/metronic   # Metronic's files from your own download (below)
 cp .env.example .env      # then fill in APP_PASSWORD, API_TOKEN and the brand settings
 pnpm dev                  # http://127.0.0.1:3000
 ```
+
+The screens are built on [Metronic](https://keenthemes.com/metronic) 9.5, which Keenthemes sells under its own license, so its files aren't in this repository. `pnpm metronic` copies the ones the CRM uses from your Metronic download (the folder that holds `metronic-tailwind-react-starter-kit`, `-demos` and `-concepts`) and applies Sobek's edits to the ones it changes. It stops if a file isn't Metronic 9.5's, and `pnpm dev` and `pnpm build` don't start until they are in place. Run it again when `scripts/metronic.json` changes.
 
 Production:
 
@@ -83,14 +88,18 @@ Set these, then rebuild. Changing the product name (white label) is for Commerci
 | `NEXT_PUBLIC_CURRENCY` | Currency for deal amounts (ISO code) |
 | `REPORT_BRAND` | Name printed on client reports |
 
-Colours are the tokens at the top of `src/app/globals.css`.
+Colours are the tokens at the top of `src/styles/globals.css`.
 
 ## Browser worker
 
-Google Maps searches, Google positions and LinkedIn people searches run in a real Chrome window on your computer:
+Google Maps searches, Google positions and LinkedIn people searches run in a real Chrome, always through a scraping proxy (`SCRAPER_PROXY`); the worker doesn't start without one.
+
+On a server it can run unattended (`WORKER_MODE=server`): a Google block or a dead proxy IP waits for the proxy's next IP instead of a person.
+
+On a computer, with a proxy that accepts that computer:
 
 ```sh
-pnpm intel
+SCRAPER_PROXY=http://host:port pnpm intel
 ```
 
 It picks up queued jobs from the app, pauses if Google shows a captcha so you can solve it in the window, and stops after 10 idle minutes. Set `APP_URL` if the app runs on another machine, and `CHROME_PATH` if Chrome isn't in the usual place.
@@ -115,7 +124,28 @@ Every client starts with the `crm_guide` tool, which hands it your profile, the 
 
 ## Built-in assistant
 
-Set an API key for any provider in `.env` (see `.env.example`) and restart, then use the chat button at the bottom right or open Assistant. It uses the same tools and instructions as the MCP endpoint. Pick the provider and model in Settings, Assistant (or from the chat's model menu). Depending on the provider it can search the web or only read a page by its address. A chat stays on the provider it started with. Chats are stored in the database.
+Set an API key for any provider in `.env` (see `.env.example`) and restart, then use the Chat button in the header or open Assistant. It uses the same tools and instructions as the MCP endpoint. Pick the provider and model in Settings, Assistant (or from the chat's model menu). Depending on the provider it can search the web or only read a page by its address. A chat stays on the provider it started with. Chats are stored in the database.
+
+## WhatsApp
+
+Link a WhatsApp number in Settings, Connect, with a QR code or a code typed on the phone. A WhatsApp message then has Send on WhatsApp on its page. The dialog:
+
+- checks the number on WhatsApp;
+- shows when the CRM last messaged it and whether it replied;
+- picks up to five files: the lead's own, its offerings', or the library of files you send to many leads.
+
+What happens after a send:
+
+- The message becomes Sent, and its page shows Delivered, then Read.
+- A reply from that number becomes a note on the lead, and the message and the lead move to Replied.
+- Messages from anyone else are not stored.
+- Only you send. The assistant drafts, and the CRM refuses to let it mark a message Sent.
+
+It runs on [Evolution API](https://github.com/evolution-foundation/evolution-api) (Apache 2.0), which links the number the way WhatsApp Web does. Run Evolution API v2.3.x yourself and fill in the `EVOLUTION_*` and `WHATSAPP_*` settings in `.env`.
+
+- Use a separate WhatsApp Business number. WhatsApp bans numbers that message many people who haven't saved them, and the link can read every chat on the number.
+- Messages go one at a time, at least 20 seconds apart, up to `WHATSAPP_DAILY_LIMIT` a day (50 by default). A second message to a number the CRM already messaged asks first.
+- Numbers are read with the lead's country: `(512) 436-0832` with "TX, USA" becomes +1 512 436 0832. Otherwise write them with + and the country code.
 
 ## Exposing the app
 
@@ -126,8 +156,11 @@ Through a tunnel the whole app is reachable, protected by `APP_PASSWORD`. Use a 
 ```sh
 pnpm typecheck
 pnpm lint
+pnpm test
 pnpm build
 ```
+
+`pnpm ui:check` (add `--flows` for the interactions) screenshots every page against the running dev server into `data/ui-check`; it drives the browser named by `UI_CHROME`, else `/opt/pw-browsers/chromium` when that exists, else the one Playwright installed.
 
 ## License
 
