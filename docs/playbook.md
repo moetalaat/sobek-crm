@@ -7,11 +7,11 @@ How leads are found, checked, researched and pitched in this CRM. The assistant 
 - The CRM tools (this app's MCP connector, or the built-in assistant).
 - A browser you can drive, for steps 2 to 4: reading the lead's site like a customer, LinkedIn and social activity, reviews and rivals. In a desktop or web chat app that is a browser extension or browser connector; in a coding agent, a browser MCP. The built-in assistant has web search and page fetching but can't sign in to LinkedIn or click through a site.
 - Without a browser, do steps 1 and 5 to 7 only, and tell the owner which checks are still open. Never describe a page, profile or review you haven't opened.
-- The browser worker (`pnpm intel`) running on the owner's computer for Maps searches, Google positions and LinkedIn people searches.
+- The browser worker (`pnpm intel`), which runs Maps searches, Google positions and LinkedIn people searches in Chrome through the scraping proxy.
 
 ## 1. Find
 
-- Search Google Maps for a niche in a place: Find businesses in the app, or `intel_search` over MCP. The browser worker (`pnpm intel`) runs the search in a real Chrome window.
+- Search Google Maps for a niche in a place: Find businesses in the app, or `intel_search` over MCP. The browser worker runs the search in a real Chrome through the scraping proxy.
 - For many niches at once, list them in `intel/niches.json` and run `node intel/niches.mjs` (Outscraper, no browser). It adds leads and quick site findings, and writes niche stats to `data/niche-stats.json` so you can compare niches before picking one.
 - Mid-level businesses make the best leads: real reviews, a working site, not a chain and not already dominating their area.
 - Skip the niches the profile lists under "never".

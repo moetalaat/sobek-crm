@@ -6,7 +6,8 @@ import { db } from "../db";
 import type { Job, JobKind, JobStatus } from "./types";
 
 // Snapshots: every collected result, keyed (maps:<query>|<location>, serp:<keyword>|<location>, site:<domain>), reused
-// while fresh. Jobs: browser work queued for the PC worker. A job for a key that is still fresh is never created.
+// while fresh. Jobs: browser work queued for the browser worker (through the scraping proxy). A job
+// for a key that is still fresh is never created.
 
 export const TTL: Record<string, number> = { maps: 14 * 864e5, serp: 7 * 864e5, site: 14 * 864e5, lh: 14 * 864e5, place: 7 * 864e5 };
 
@@ -63,7 +64,10 @@ export function getJob(id: number): Job | null {
 	return r ? toJob(r) : null;
 }
 
-/** The worker takes the oldest queued job. A job running for over 20 minutes is assumed lost and handed out again. */
+/**
+ * The worker takes the oldest queued job. A job running for over 20 minutes without a sign of life is assumed lost
+ * and handed out again (the server worker renews it every 30 seconds while it works, see renewJob).
+ */
 export function claimJob(kinds: JobKind[]): Job | null {
 	db().prepare("UPDATE intel_jobs SET status = 'queued' WHERE status = 'running' AND started_at < ?").run(Date.now() - 20 * 6e4);
 	const r = db()
@@ -85,7 +89,18 @@ export function finishJob(id: number, result: unknown, error?: string | null): J
 	return getJob(id);
 }
 
-// The worker polls every 15 seconds; its last poll tells the screens whether it is running.
+/** The worker is still on this job: restart its 20-minute lease. */
+export function renewJob(id: number) {
+	db().prepare("UPDATE intel_jobs SET started_at = ? WHERE id = ? AND status = 'running'").run(Date.now(), id);
+}
+
+/** The worker is stopping mid-job (a redeploy): put the job back in the queue. */
+export function releaseJob(id: number) {
+	db().prepare("UPDATE intel_jobs SET status = 'queued', started_at = NULL WHERE id = ? AND status = 'running'").run(id);
+}
+
+// The worker polls every 15 seconds when idle and pings every 30 while it works; the last sign of life tells the
+// screens whether it is running.
 const g = globalThis as unknown as { __intelSeen?: number };
 export const workerPing = () => void (g.__intelSeen = Date.now());
 

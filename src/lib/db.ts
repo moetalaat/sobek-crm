@@ -145,6 +145,32 @@ export function db(): DatabaseSync {
 			created_at INTEGER NOT NULL
 		);
 		CREATE INDEX IF NOT EXISTS assistant_messages_chat ON assistant_messages(chat_id);
+		CREATE TABLE IF NOT EXISTS wa_messages (
+			id INTEGER PRIMARY KEY AUTOINCREMENT,
+			dir TEXT NOT NULL,
+			batch INTEGER,
+			wa_id TEXT UNIQUE,
+			jid TEXT,
+			number TEXT NOT NULL,
+			message_id INTEGER,
+			record_id INTEGER,
+			kind TEXT NOT NULL,
+			file_name TEXT,
+			status TEXT NOT NULL,
+			error TEXT,
+			at INTEGER NOT NULL,
+			updated_at INTEGER NOT NULL
+		);
+		CREATE INDEX IF NOT EXISTS wa_messages_message ON wa_messages(message_id);
+		CREATE INDEX IF NOT EXISTS wa_messages_number ON wa_messages(number);
+		CREATE INDEX IF NOT EXISTS wa_messages_jid ON wa_messages(jid);
+		CREATE TABLE IF NOT EXISTS wa_library (
+			id INTEGER PRIMARY KEY AUTOINCREMENT,
+			name TEXT NOT NULL,
+			mime TEXT,
+			size INTEGER NOT NULL,
+			created_at INTEGER NOT NULL
+		);
 	`);
 	// Chats made before providers existed were all Anthropic.
 	const chatCols = (d.prepare("PRAGMA table_info(assistant_chats)").all() as { name: string }[]).map((c) => c.name);

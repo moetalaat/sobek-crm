@@ -28,6 +28,10 @@ function set(key: string, value: string | null) {
 	else db().prepare("INSERT INTO app_settings (key, value, updated_at) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at").run(key, value, Date.now());
 }
 
+/** Other modules' own keys (whatsapp.*), stored the same way. */
+export const readSetting = get;
+export const writeSetting = set;
+
 export function defaultGuide(k: GuideKey): string {
 	try {
 		return readFileSync(path.join(process.cwd(), "docs", `${k}.md`), "utf8").replace(/\r\n/g, "\n");
@@ -60,7 +64,7 @@ export const assistantReady = () => keyedProviders().length > 0;
 /** The model a provider uses: picked in Settings, else its env var, else its default. */
 export function modelFor(id: ProviderId): string {
 	const p = provider(id);
-	return get(`assistant.model.${id}`) ?? process.env[p.modelEnv]?.trim() ?? (id === "anthropic" ? process.env.ASSISTANT_MODEL?.trim() : undefined) ?? p.defaultModel;
+	return get(`assistant.model.${id}`) ?? (process.env[p.modelEnv]?.trim() || undefined) ?? (id === "anthropic" ? process.env.ASSISTANT_MODEL?.trim() || undefined : undefined) ?? p.defaultModel;
 }
 
 export function assistantSettings(): AssistantSettings {

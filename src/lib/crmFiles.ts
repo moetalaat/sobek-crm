@@ -24,8 +24,11 @@ const toFile = (r: Row): CrmFile => ({
 	createdAt: r.created_at,
 });
 
-const ext = (name: string) => (path.extname(name).toLowerCase().match(/^\.[a-z0-9]{1,8}$/) ?? [""])[0];
-const blobPath = (r: Pick<Row, "id" | "name">) => path.join(DIR, `${r.id}${ext(r.name)}`);
+/** A file's extension as stored on disk (".pdf"), or "" when it has none or an odd one. */
+export const fileExt = (name: string) => (path.extname(name).toLowerCase().match(/^\.[a-z0-9]{1,8}$/) ?? [""])[0];
+/** An uploaded file's name made safe to keep and to send on. */
+export const cleanFileName = (name: string) => name.replace(/[\\/:*?"<>|]+/g, "_").slice(0, 200) || "file";
+const blobPath = (r: Pick<Row, "id" | "name">) => path.join(DIR, `${r.id}${fileExt(r.name)}`);
 
 export function filesOf(recordId: number): CrmFile[] {
 	return (db().prepare("SELECT * FROM crm_files WHERE record_id = ? ORDER BY created_at, id").all(recordId) as unknown as Row[]).map(toFile);
@@ -49,7 +52,7 @@ export function addLink(recordId: number, url: string, name?: string | null): Cr
 
 export function addFile(recordId: number, name: string, mime: string, bytes: Buffer): CrmFile | null {
 	if (!bytes.length || bytes.length > MAX_FILE) return null;
-	const clean = name.replace(/[\\/:*?"<>|]+/g, "_").slice(0, 200) || "file";
+	const clean = cleanFileName(name);
 	const r = db().prepare("INSERT INTO crm_files (record_id, kind, name, mime, size, created_at) VALUES (?, 'file', ?, ?, ?, ?)").run(recordId, clean, mime || "application/octet-stream", bytes.length, Date.now());
 	const id = Number(r.lastInsertRowid);
 	mkdirSync(DIR, { recursive: true });

@@ -7,6 +7,7 @@ import { getRecord } from "../crm";
 import { analyzeSeo } from "./seo/engine";
 import { enqueue, fresh, getSnap, openJob, putSnap, lastJob } from "./store";
 import { CTR, domainOf, mapsKey, norm, PACK, serpKey, siteKey, type Analysis, type Competitor, type Fix, type KeywordRow, type MapsResult, type Place, type SerpResult, type SiteFacts, type SiteSnap } from "./types";
+import { proxiedFetch } from "@/lib/net";
 
 // An analysis compares one CRM record (a lead, contact or account) with its local rivals: the businesses Google Maps
 // shows for the niche in that city. Everything is computed on read from snapshots, so a refresh only re-collects what
@@ -20,7 +21,8 @@ const running = new Set<string>();
 let active = 0;
 const waiting: (() => void)[] = [];
 const slot = async () => {
-	if (active < 3) return void active++;
+	// Two audits at a time: they go through the scraping proxy, whose connections the browser worker shares.
+	if (active < 2) return void active++;
 	await new Promise<void>((r) => waiting.push(r));
 	active++;
 };
@@ -42,7 +44,7 @@ export function auditSite(url: string, force = false) {
 			const r = await analyzeSeo(url);
 			let schema = false;
 			try {
-				const html = await (await fetch(r.url, { signal: AbortSignal.timeout(10000), headers: { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" } })).text();
+				const html = await (await proxiedFetch(r.url, { signal: AbortSignal.timeout(10000), headers: { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" } })).text();
 				schema = /application\/ld\+json/i.test(html);
 			} catch {}
 			const facts: SiteFacts = {

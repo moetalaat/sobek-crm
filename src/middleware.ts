@@ -4,11 +4,11 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { SESSION_COOKIE, isValidSession } from "@/lib/auth";
 
-const PUBLIC = ["/login", "/api/login", "/api/mcp/", "/api/intel/agent/", "/mcp", "/oauth/", "/.well-known/"];
+const PUBLIC = ["/login", "/api/login", "/api/mcp/", "/api/intel/agent/", "/api/whatsapp/hook/", "/mcp", "/oauth/", "/.well-known/", "/media/images/2600x1200/bg-10.png", "/media/images/2600x1200/bg-10-dark.png"];
 
 export async function middleware(req: NextRequest) {
 	const { pathname } = req.nextUrl;
-	// The MCP endpoints, the connector sign-in and the browser worker check their own credentials.
+	// The MCP endpoints, the connector sign-in, the browser worker and the WhatsApp webhook check their own credentials.
 	if (PUBLIC.some((p) => (p.endsWith("/") ? pathname.startsWith(p) : pathname === p))) return NextResponse.next();
 	if (await isValidSession(req.cookies.get(SESSION_COOKIE)?.value)) return NextResponse.next();
 	// Scripts may call the API with the token as a bearer.
