@@ -14,9 +14,12 @@ const SECURITY_HEADERS = [
 ];
 
 const nextConfig: NextConfig = {
-	serverExternalPackages: ["playwright-core"],
+	serverExternalPackages: ["playwright-core", "undici"],
 	images: { unoptimized: true },
 	poweredByHeader: false,
+	// `next dev` only. It drops a compiled route after 60 s idle and compiles it again on the next request (2 to 17 s,
+	// slower the longer the server has run), which times out the screen checker's flows. Keep them for the session.
+	onDemandEntries: { maxInactiveAge: 8 * 60 * 60 * 1000 },
 	async headers() {
 		return [{ source: "/:path*", headers: SECURITY_HEADERS }];
 	},

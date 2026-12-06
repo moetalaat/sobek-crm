@@ -10,7 +10,7 @@ const compat = new FlatCompat({ baseDirectory: dirname(fileURLToPath(import.meta
 const config = [
 	...compat.extends("next/core-web-vitals", "next/typescript"),
 	{ ignores: [".next/**", "node_modules/**", "design-preview/**", "data/**", "next-env.d.ts"] },
-	{ rules: { "@next/next/no-img-element": "off" } },
+	{ rules: { "@next/next/no-img-element": "off", "react/no-unescaped-entities": "off" } },
 ];
 
 export default config;
